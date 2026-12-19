@@ -2,95 +2,105 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="学習計画">
   <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAMAAAAKE/YAAAAAYFBMVEX///////7//v7//v3//fz//fv+/fz+/fv+/fr88+r23sPy0KnruX/lolXhlT3dhyPaeg3aeQrZeQnZeAnaeAjZeAjZeAfZdwfZdwbZdwXYdQLYcgDXcQDXbwDWbQDVagCcMPQZAAAF1ElEQVR42u2cW5ujIAyG8bAqKgq4eMb+/3+54GqnnVqL46ndzXcxF30Y+xYxJCQRlR8oBNAADdAADdAADdAADdAADdAADdAADdAADdAADdAADdAADdAHQnMuON9s2CHQeS5lK2WebzLsGOi8bkgURqSp8w2GHQNdVCxCWhEri9XDDoLOZIQC3/UDFMls9bBjoEWTINdSM2i5VtKIlcMOgmZdjPz+vvso7tjKYQD9z0AXvb7RFE80OexQ6EIwlpVVr993NL+rJ5ocVmaMieIQaMGqtutkxWkveUMj6VNNDOOV7Lq2YmJ36Jw3XZnEcRTiUcjqaSyEZ/U4LIziOCm7huf7QvOqS+MQbagwTruK7wnNWxpjfY991xllX7/fdmY0Ncz19ZLBMW35ftBcpmqWfWfLmXYUd5hKvhc0lwlGgYU2lhUgnCyiXgAtmhQjF+0gF+F0iUNiDl2UWYh+oV30C4XZAo8V/WDDHu7qoImPpjT/n8s2d2PovKb4agIsz7PXz6/tedbVomBqHtKgJRPtjU+8/hMM+pp9P5jRxLDrpZS8JVNtPtNNaA1PoY2CiCTpoJv9OZ3RxLCERAEa7phrhc3mM61MRzBsxI561jspm1715YbmUjdPNDlMyk7ZI2fY3QNzA4KMbTQZb6UTJB1lmehF79w3Kp5ocljGaJcE41URMbbVaLHtcFEo2VZBAJPhYPqX2A9z6Gj6W1dC33webQ6tjwDcYaZv7+NKaL3qxsuany0YP4jteB8ddOsorDxCUO7M8KioVdeKza3HCG2jpM22OqzJ2mQwegq6OQy6KM2OxaaHnQS97gDyLOhVR72nQa85VD8QuqZsI9H6KOj00m2mS3oItDIA8YaKriHXvtBonzhxX2jX31AuzDRAAzRYD7AesCN+pu/xoV7egz/9c50YBAD0MYHtrIo3hM5ZWc+qyvi7QYta1nReUor3gta50HA+uYyjRM7UGxwP3efoXiueOaM7HFqnjlDg2LNyXA/Fz0/LD4fWx7eBQR7ZwenTE7Pjl0cV2o6R/0YkexPoQq8Ok2yibz8/bT8cuqIYmcy0b70PdMllZPsmxREz+/4J0IlJ7UeAwucn1yfYaRm/DBg9GynjId4Huiia+PXuEqYNfyvfI+9S8iIGTJoZ5nO8PF7L+5hPflfDWMbvlImz/emc34V84iGV38rH3yGy94lc8krSxEBpcy1pOx06r7PYxOtDQZiMTvbZ0HlJw94/eiUF6Y7p9bOhuU4kG1U2WT4KBtt9MrSKCHzHtNAwGOskToZmHTE/oXQsLKriHaBjI/dpuAamdQEz/f+s6b/Ww/ks6/GZdvojd8QP8j34WAopRCY4LZv2mXSZ5lt4eblQDN/QnklK8dezPtmfzusmiaPQTBHJHmOYEwLbmkaLWlrSh6PIM5ZHiDzfNZTnT8Tlx597qI07WDLTuvrx2Gqxx1pT9TucRZlny344P9231pQ/VPUaH0DeOnffTfx9Ve/2Rd/f66c3gd63fvquUr1lmy2Pds9K9dueAIdcGOOcqo/8JdBqMiXNruKcsQtxduwJyOt0bIO0LUzaTu+Eap0v6JhzVLjS3WyeUnYtwZY99lamxt05xn0uynxYQ3OOpVsfSe/7jN9ptjjIveNEdDvmEDd4lrnxWNJRRK4dRbb9ZXqXLI/H23K9kofIHh1FFcWO89X66Opc3OJurfts3devcGxMq2Jz6H4D9NFO8tVEm7dRLmiizOtwL2p/LsWxClpoA+LvwzyX4lgFXXKdC9+2LXhoDcZzKY510JpaGSnXtbcjtl33RVpmLXTJ65rgfnKM3eg5+f1tw6Sud+wbV+u6kJSEeLuZxiGhslj4OoTFL3DgtWx1Sss0NJyLGuOYpK2sF7+baflbJwomGtl1cibwNlOrr9IItvxlGT96KYlOaWVitTLlK/7opUzwQjSABmiABmiABmiABmiABmiABmiABmiABmiABmiABmiABmiABmiABuhd9QdjEtJJoDmk7AAAAABJRU5ErkJggg==">
   <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAMAAAAKE/YAAAAAYFBMVEX///////7//v7//v3//fz//fv+/fz+/fv+/fr88+r23sPy0KnruX/lolXhlT3dhyPaeg3aeQrZeQnZeAnaeAjZeAjZeAfZdwfZdwbZdwXYdQLYcgDXcQDXbwDWbQDVagCcMPQZAAAF1ElEQVR42u2cW5ujIAyG8bAqKgq4eMb+/3+54GqnnVqL46ndzXcxF30Y+xYxJCQRlR8oBNAADdAADdAADdAADdAADdAADdAADdAADdAADdAADdAADdAHQnMuON9s2CHQeS5lK2WebzLsGOi8bkgURqSp8w2GHQNdVCxCWhEri9XDDoLOZIQC3/UDFMls9bBjoEWTINdSM2i5VtKIlcMOgmZdjPz+vvso7tjKYQD9z0AXvb7RFE80OexQ6EIwlpVVr993NL+rJ5ocVmaMieIQaMGqtutkxWkveUMj6VNNDOOV7Lq2YmJ36Jw3XZnEcRTiUcjqaSyEZ/U4LIziOCm7huf7QvOqS+MQbagwTruK7wnNWxpjfY991xllX7/fdmY0Ncz19ZLBMW35ftBcpmqWfWfLmXYUd5hKvhc0lwlGgYU2lhUgnCyiXgAtmhQjF+0gF+F0iUNiDl2UWYh+oV30C4XZAo8V/WDDHu7qoImPpjT/n8s2d2PovKb4agIsz7PXz6/tedbVomBqHtKgJRPtjU+8/hMM+pp9P5jRxLDrpZS8JVNtPtNNaA1PoY2CiCTpoJv9OZ3RxLCERAEa7phrhc3mM61MRzBsxI561jspm1715YbmUjdPNDlMyk7ZI2fY3QNzA4KMbTQZb6UTJB1lmehF79w3Kp5ocljGaJcE41URMbbVaLHtcFEo2VZBAJPhYPqX2A9z6Gj6W1dC33webQ6tjwDcYaZv7+NKaL3qxsuany0YP4jteB8ddOsorDxCUO7M8KioVdeKza3HCG2jpM22OqzJ2mQwegq6OQy6KM2OxaaHnQS97gDyLOhVR72nQa85VD8QuqZsI9H6KOj00m2mS3oItDIA8YaKriHXvtBonzhxX2jX31AuzDRAAzRYD7AesCN+pu/xoV7egz/9c50YBAD0MYHtrIo3hM5ZWc+qyvi7QYta1nReUor3gta50HA+uYyjRM7UGxwP3efoXiueOaM7HFqnjlDg2LNyXA/Fz0/LD4fWx7eBQR7ZwenTE7Pjl0cV2o6R/0YkexPoQq8Ok2yibz8/bT8cuqIYmcy0b70PdMllZPsmxREz+/4J0IlJ7UeAwucn1yfYaRm/DBg9GynjId4Huiia+PXuEqYNfyvfI+9S8iIGTJoZ5nO8PF7L+5hPflfDWMbvlImz/emc34V84iGV38rH3yGy94lc8krSxEBpcy1pOx06r7PYxOtDQZiMTvbZ0HlJw94/eiUF6Y7p9bOhuU4kG1U2WT4KBtt9MrSKCHzHtNAwGOskToZmHTE/oXQsLKriHaBjI/dpuAamdQEz/f+s6b/Ww/ks6/GZdvojd8QP8j34WAopRCY4LZv2mXSZ5lt4eblQDN/QnklK8dezPtmfzusmiaPQTBHJHmOYEwLbmkaLWlrSh6PIM5ZHiDzfNZTnT8Tlx597qI07WDLTuvrx2Gqxx1pT9TucRZlny344P9231pQ/VPUaH0DeOnffTfx9Ve/2Rd/f66c3gd63fvquUr1lmy2Pds9K9dueAIdcGOOcqo/8JdBqMiXNruKcsQtxduwJyOt0bIO0LUzaTu+Eap0v6JhzVLjS3WyeUnYtwZY99lamxt05xn0uynxYQ3OOpVsfSe/7jN9ptjjIveNEdDvmEDd4lrnxWNJRRK4dRbb9ZXqXLI/H23K9kofIHh1FFcWO89X66Opc3OJurfts3devcGxMq2Jz6H4D9NFO8tVEm7dRLmiizOtwL2p/LsWxClpoA+LvwzyX4lgFXXKdC9+2LXhoDcZzKY510JpaGSnXtbcjtl33RVpmLXTJ65rgfnKM3eg5+f1tw6Sud+wbV+u6kJSEeLuZxiGhslj4OoTFL3DgtWx1Sss0NJyLGuOYpK2sF7+baflbJwomGtl1cibwNlOrr9IItvxlGT96KYlOaWVitTLlK/7opUzwQjSABmiABmiABmiABmiABmiABmiABmiABmiABmiABmiABmiABmiABuhd9QdjEtJJoDmk7AAAAABJRU5ErkJggg==">
-  <title>学習計画ガントチャート</title>
+  <title>index</title>
   <style>
     :root {
-      --bg-main: #f8fafc;
-      --bg-card: #ffffff;
-      --bg-subtle: #f1f5f9;
-      --text-main: #0f172a;
-      --text-sub: #475569;
-      --text-muted: #94a3b8;
+      --bg: #f6f7fb;
+      --surface: #ffffff;
+      --surface-sub: #f1f5f9;
       --border: #e2e8f0;
       --border-strong: #cbd5e1;
-      --accent: #3b82f6;
-      --accent-dark: #1d4ed8;
-      --indigo: #4f46e5;
-      --emerald: #10b981;
-      --amber: #f59e0b;
-      --rose: #e11d48;
-      --slate: #1e293b;
+      --ink: #0f172a;
+      --ink-sub: #475569;
+      --ink-muted: #94a3b8;
+      --brand: #d97706;
+      --brand-hover: #b45309;
+      --accent: #4f46e5;
+      --ok: #059669;
+      --ok-soft: #ecfdf5;
+      --ok-border: #a7f3d0;
+      --warn: #b45309;
+      --warn-soft: #fffbeb;
+      --warn-border: #fcd34d;
+      --danger: #e11d48;
+      --danger-soft: #fff1f2;
+      --danger-border: #fecdd3;
+      --purple: #6d28d9;
+      --purple-soft: #f5f3ff;
+      --purple-border: #c4b5fd;
+      --radius: 12px;
       --radius-sm: 8px;
-      --radius-md: 12px;
-      --radius-lg: 14px;
-      --week-col-width: 78px;
-      --left-col-width: 360px;
+      --left-col: 280px;
+      --week-col: 84px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.14);
     }
 
-    * {
-      box-sizing: border-box;
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
       margin: 0;
       padding: 0;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    body {
+      background: var(--bg);
+      color: var(--ink);
       font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
-      background-color: var(--bg-main);
-      color: var(--text-main);
+      font-size: 14px;
       line-height: 1.45;
-      padding-bottom: 40px;
-      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-text-size-adjust: 100%;
     }
 
-    /* Minimal Refined Header */
-    .app-header {
-      background: #0f172a;
-      color: #ffffff;
-      padding: 14px 24px;
+    h1, h2, h3, p { margin: 0; }
+    button, input, select, textarea { font-family: inherit; font-size: inherit; color: inherit; }
+    button { cursor: pointer; border: none; background: transparent; padding: 0; }
+
+    .hidden { display: none !important; }
+
+    /* Header */
+    .topbar {
       position: sticky;
       top: 0;
       z-index: 40;
+      background: #0f172a;
+      color: #ffffff;
+      padding-top: env(safe-area-inset-top, 0px);
       border-bottom: 1px solid #1e293b;
     }
-
-    .header-inner {
-      max-width: 1440px;
+    .topbar-inner {
+      max-width: 1400px;
       margin: 0 auto;
+      padding: 11px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 12px;
       flex-wrap: wrap;
     }
-
-    .goal-area {
+    .brand {
       display: flex;
       align-items: center;
-      gap: 11px;
-      flex-wrap: wrap;
+      gap: 10px;
+      min-width: 0;
       cursor: pointer;
     }
-
     .brand-icon {
       width: 34px;
       height: 34px;
-      background: #d97706;
+      background: var(--brand);
       border-radius: 10px;
       display: grid;
       place-items: center;
       color: #ffffff;
       flex: none;
-      box-shadow: 0 2px 6px rgba(217, 119, 6, 0.35);
     }
-
     .brand-icon svg {
       width: 19px;
       height: 19px;
@@ -100,596 +110,387 @@
       stroke-linejoin: round;
       fill: none;
     }
-
-    .exam-title {
-      font-size: 1.15rem;
+    .brand-title {
+      font-size: 15.5px;
       font-weight: 700;
-      letter-spacing: -0.01em;
       color: #f8fafc;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
-
-    .exam-sub-meta {
-      font-size: 0.8rem;
+    .brand-meta {
+      font-size: 12px;
       color: #94a3b8;
-      font-weight: 500;
+      white-space: nowrap;
     }
-
     .header-actions {
       display: flex;
       align-items: center;
       gap: 8px;
-      flex-wrap: wrap;
     }
 
+    /* Buttons */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 5px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      padding: 7px 13px;
+      height: 34px;
+      padding: 0 12px;
       border-radius: var(--radius-sm);
+      font-size: 12.5px;
+      font-weight: 600;
       border: 1px solid transparent;
-      cursor: pointer;
-      transition: all 0.14s ease;
       white-space: nowrap;
-      user-select: none;
+      transition: background 0.14s, border-color 0.14s;
     }
-
-    .btn:active {
-      transform: translateY(1px);
+    .btn-sm { height: 28px; padding: 0 9px; font-size: 12px; }
+    .btn-primary { background: var(--brand); color: #ffffff; }
+    .btn-primary:hover { background: var(--brand-hover); }
+    .btn-dark-ghost {
+      background: rgba(255, 255, 255, 0.1);
+      color: #f1f5f9;
+      border-color: rgba(255, 255, 255, 0.15);
     }
+    .btn-dark-ghost:hover { background: rgba(255, 255, 255, 0.18); }
+    .btn-outline { background: var(--surface); color: var(--ink); border-color: var(--border-strong); }
+    .btn-outline:hover { background: var(--surface-sub); }
+    .btn-danger { background: var(--danger-soft); color: var(--danger); border-color: var(--danger-border); }
+    .btn-danger-fill { background: var(--danger); color: #ffffff; }
 
-    .btn-primary {
-      background: #d97706;
-      color: #ffffff;
-    }
-
-    .btn-primary:hover {
-      background: #b45309;
-    }
-
-    .btn-ghost {
-      background: rgba(255, 255, 255, 0.08);
-      color: #e2e8f0;
-      border-color: rgba(255, 255, 255, 0.14);
-    }
-
-    .btn-ghost:hover {
-      background: rgba(255, 255, 255, 0.15);
-    }
-
-    .btn-outline {
-      background: #ffffff;
-      color: var(--text-main);
-      border-color: var(--border-strong);
-    }
-
-    .btn-outline:hover {
-      background: var(--bg-subtle);
-    }
-
-    .btn-danger {
-      background: #fff1f2;
-      color: var(--rose);
-      border-color: #fecdd3;
-    }
-
-    .btn-sm {
-      padding: 5px 10px;
-      font-size: 0.75rem;
-    }
-
-    /* Main Container */
-    .main-container {
-      max-width: 1440px;
-      margin: 18px auto 0;
-      padding: 0 20px;
+    /* Main */
+    .main {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 16px 18px 40px;
       display: flex;
       flex-direction: column;
-      gap: 16px;
-    }
-
-    /* 3 Clean Reverse-Calculation Cards */
-    .summary-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
       gap: 14px;
     }
 
-    @media (max-width: 820px) {
-      .summary-grid {
-        grid-template-columns: 1fr;
-      }
-      :root {
-        --left-col-width: 240px;
-        --week-col-width: 68px;
-      }
+    /* Compact Summary Strip */
+    .summary-strip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .summary-stat {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+    .summary-label { font-size: 12px; font-weight: 600; color: var(--ink-sub); }
+    .summary-num { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+    .summary-sub { font-size: 12px; color: var(--ink-sub); font-weight: 600; }
+    .progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1;
+      min-width: 220px;
+      max-width: 420px;
+    }
+    .progress-bar {
+      flex: 1;
+      height: 8px;
+      background: var(--surface-sub);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--ok);
+      transition: width 0.25s;
     }
 
-    .metric-card {
-      background: var(--bg-card);
-      border-radius: var(--radius-md);
-      padding: 14px 18px;
+    /* This Week Focus Box */
+    details.focus-box {
+      background: var(--surface);
       border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+    details.focus-box summary {
+      padding: 11px 16px;
+      cursor: pointer;
+      list-style: none;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-    }
-
-    .metric-left {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .metric-label {
-      font-size: 0.76rem;
-      font-weight: 600;
-      color: var(--text-sub);
-    }
-
-    .metric-value-row {
-      display: flex;
-      align-items: baseline;
-      gap: 4px;
-    }
-
-    .metric-value {
-      font-size: 1.65rem;
-      font-weight: 800;
-      color: var(--text-main);
-      letter-spacing: -0.02em;
-    }
-
-    .metric-unit {
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--text-sub);
-    }
-
-    .metric-right {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 4px;
-      text-align: right;
-    }
-
-    .metric-sub {
-      font-size: 0.74rem;
-      color: var(--text-sub);
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      padding: 2px 8px;
-      border-radius: 999px;
-      font-size: 0.72rem;
+      gap: 10px;
       font-weight: 700;
+      font-size: 13.5px;
+      user-select: none;
     }
-
-    .badge-ok { background: #ecfdf5; color: #047857; }
-    .badge-warn { background: #fffbeb; color: #b45309; }
-    .badge-over { background: #fff1f2; color: #be123c; }
-    .badge-neutral { background: var(--bg-subtle); color: var(--text-sub); }
-
-    /* Gantt Workspace Card */
-    .workspace-card {
-      background: var(--bg-card);
-      border-radius: var(--radius-lg);
+    details.focus-box summary::-webkit-details-marker { display: none; }
+    .caret {
+      display: inline-block;
+      margin-right: 6px;
+      color: var(--ink-muted);
+      transition: transform 0.15s;
+    }
+    details.focus-box[open] .caret { transform: rotate(90deg); }
+    .focus-body {
+      padding: 10px 16px 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .focus-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 11px;
+      border-radius: 9px;
+      background: var(--surface-sub);
       border: 1px solid var(--border);
-      overflow: hidden;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);
     }
+    .focus-item.is-overdue {
+      background: var(--danger-soft);
+      border-color: var(--danger-border);
+    }
+    .focus-item-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      flex: 1;
+    }
+    .color-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex: none;
+    }
+    .focus-title {
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      cursor: pointer;
+    }
+    .focus-parent {
+      font-size: 11.5px;
+      color: var(--ink-sub);
+      white-space: nowrap;
+    }
+    .focus-tag {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .focus-tag.overdue { background: #ffe4e6; color: var(--danger); }
+    .focus-tag.pin { background: var(--warn-soft); color: var(--warn); border: 1px solid var(--warn-border); }
 
-    .workspace-toolbar {
-      padding: 10px 16px;
+    /* Gantt Workspace */
+    .workspace {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+    .toolbar {
+      padding: 10px 14px;
       border-bottom: 1px solid var(--border);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
       flex-wrap: wrap;
-      background: #ffffff;
     }
-
     .filter-pills {
       display: flex;
       align-items: center;
       gap: 6px;
       flex-wrap: wrap;
     }
-
-    .filter-chip {
-      padding: 4px 11px;
+    .chip {
+      padding: 4px 10px;
       border-radius: 999px;
-      font-size: 0.76rem;
+      font-size: 12px;
       font-weight: 600;
-      border: 1px solid var(--border);
-      background: #ffffff;
-      color: var(--text-sub);
-      cursor: pointer;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-sub);
     }
-
-    .filter-chip.active {
-      background: var(--slate);
+    .chip.active {
+      background: #0f172a;
+      border-color: #0f172a;
       color: #ffffff;
-      border-color: var(--slate);
     }
-
     .toolbar-right {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
+      flex-wrap: wrap;
     }
-
-    .select-control {
-      padding: 5px 9px;
+    .select-sm {
+      height: 28px;
+      padding: 0 8px;
       border-radius: var(--radius-sm);
       border: 1px solid var(--border-strong);
-      font-size: 0.76rem;
+      font-size: 12px;
       font-weight: 600;
-      color: var(--text-main);
-      background: #ffffff;
+      background: var(--surface);
     }
 
     /* Gantt Table */
-    .gantt-scroll-container {
+    .gantt-scroll {
       overflow-x: auto;
-      position: relative;
       -webkit-overflow-scrolling: touch;
+      position: relative;
     }
-
     .gantt-table {
       display: flex;
       flex-direction: column;
       min-width: max-content;
     }
-
     .gantt-row {
       display: flex;
       border-bottom: 1px solid var(--border);
-      min-height: 50px;
     }
-
     .gantt-row.header-months {
-      min-height: 28px;
-      background: #f8fafc;
-      font-size: 0.72rem;
+      min-height: 26px;
+      background: var(--surface-sub);
+      font-size: 11.5px;
       font-weight: 700;
-      color: var(--text-sub);
+      color: var(--ink-sub);
     }
-
     .gantt-row.header-weeks {
-      min-height: 44px;
+      min-height: 34px;
       background: #f8fafc;
-      font-size: 0.72rem;
-      color: var(--text-sub);
+      font-size: 11.5px;
+      color: var(--ink-sub);
       border-bottom: 2px solid var(--border-strong);
     }
-
     .gantt-row.parent-row {
-      min-height: 54px;
+      min-height: 50px;
       background: #f8fafc;
       border-top: 1px solid var(--border-strong);
     }
-
     .gantt-row.child-row {
-      min-height: 48px;
-      background: #ffffff;
+      min-height: 54px;
+      background: var(--surface);
     }
 
-    .gantt-row.child-row:hover {
-      background: #fcfdff;
-    }
-
-    .gantt-left-cell {
-      width: var(--left-col-width);
-      flex-shrink: 0;
+    .gantt-left {
+      width: var(--left-col);
+      flex: none;
       position: sticky;
       left: 0;
       z-index: 20;
       border-right: 2px solid var(--border-strong);
-      padding: 6px 12px;
+      padding: 6px 10px;
       display: flex;
       flex-direction: column;
       justify-content: center;
       background: inherit;
     }
-
-    .gantt-row.header-months .gantt-left-cell,
-    .gantt-row.header-weeks .gantt-left-cell {
-      background: #f1f5f9;
+    .gantt-row.header-months .gantt-left,
+    .gantt-row.header-weeks .gantt-left {
+      background: var(--surface-sub);
       z-index: 25;
       font-weight: 700;
     }
+    .gantt-row.parent-row .gantt-left { background: #f1f5f9; }
+    .gantt-row.child-row .gantt-left { padding-left: 16px; background: var(--surface); }
 
-    .gantt-row.parent-row .gantt-left-cell {
-      background: #f1f5f9;
-    }
-
-    .gantt-row.child-row .gantt-left-cell {
-      padding-left: 24px;
-      background: #ffffff;
-    }
-
-    .gantt-timeline-cells {
+    .gantt-timeline {
       display: flex;
       position: relative;
     }
-
     .month-cell {
       border-right: 1px solid var(--border-strong);
-      padding: 4px 10px;
+      padding: 3px 8px;
       display: flex;
       align-items: center;
       font-weight: 700;
-      color: var(--text-main);
-      background: #f1f5f9;
+      color: var(--ink);
       white-space: nowrap;
     }
-
     .week-cell {
-      width: var(--week-col-width);
-      flex-shrink: 0;
+      width: var(--week-col);
+      flex: none;
       border-right: 1px solid var(--border);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 2px;
       position: relative;
-      user-select: none;
     }
+    .week-cell.is-current { background: rgba(79, 70, 229, 0.05); }
+    .week-cell.is-exam { background: rgba(225, 29, 72, 0.06); }
+    .header-weeks .week-cell.is-current { background: #eef2ff; color: var(--accent); font-weight: 800; }
+    .header-weeks .week-cell.is-exam { background: #ffe4e6; color: var(--danger); font-weight: 800; }
 
-    .week-cell.is-current-week {
-      background: rgba(79, 70, 229, 0.04);
-    }
-
-    .week-cell.is-exam-week {
-      background: rgba(225, 29, 72, 0.05);
-    }
-
-    .header-weeks .week-cell.is-current-week {
-      background: #eef2ff;
-      color: var(--indigo);
-    }
-
-    .header-weeks .week-cell.is-exam-week {
-      background: #ffe4e6;
-      color: var(--rose);
-    }
-
-    .week-date-label {
-      font-size: 0.71rem;
-      font-weight: 700;
-      line-height: 1.1;
-    }
-
-    .week-load-label {
-      font-size: 0.63rem;
-      font-weight: 600;
-      margin-top: 2px;
-      color: var(--text-muted);
-    }
-
-    .week-load-label.over-limit {
-      color: var(--rose);
-      font-weight: 800;
-      background: #ffe4e6;
-      padding: 0 4px;
-      border-radius: 3px;
-    }
-
-    /* Parent Cell Elements */
-    .parent-line {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6px;
-    }
-
-    .parent-title-group {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      min-width: 0;
-      flex: 1;
-    }
-
-    .icon-btn {
-      width: 22px;
-      height: 22px;
-      border-radius: 5px;
-      border: 1px solid var(--border-strong);
-      background: #ffffff;
-      color: var(--text-sub);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.68rem;
+    /* Separated Bar + Pin Tracks inside child rows */
+    .child-timeline-cell {
       cursor: pointer;
-      flex-shrink: 0;
+      justify-content: flex-end;
+      padding: 30px 3px 4px;
     }
-
-    .icon-btn:hover {
-      border-color: var(--text-main);
-      color: var(--text-main);
+    .child-timeline-cell:hover,
+    .parent-timeline-cell:hover {
+      background: rgba(79, 70, 229, 0.05);
     }
-
-    .icon-btn:disabled {
-      opacity: 0.3;
-      cursor: default;
-    }
-
-    .color-bar-dot {
-      width: 8px;
-      height: 16px;
-      border-radius: 3px;
-      flex-shrink: 0;
-    }
-
-    .parent-name {
-      font-size: 0.84rem;
-      font-weight: 800;
-      color: var(--text-main);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+    .parent-timeline-cell {
       cursor: pointer;
+      justify-content: flex-end;
+      padding: 14px 3px 4px;
     }
 
-    .parent-sub-line {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6px;
-      margin-top: 3px;
-      padding-left: 28px;
-    }
-
-    .parent-goal-text {
-      font-size: 0.71rem;
-      font-weight: 600;
-      color: var(--text-sub);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      cursor: pointer;
-    }
-
-    .parent-controls {
-      display: flex;
-      align-items: center;
-      gap: 3px;
-      flex-shrink: 0;
-    }
-
-    .mini-add-btn {
-      font-size: 0.68rem;
-      font-weight: 700;
-      padding: 2px 7px;
-      border-radius: 5px;
-      border: 1px solid var(--border-strong);
-      background: #ffffff;
-      color: var(--text-main);
-      cursor: pointer;
-    }
-
-    .mini-add-btn:hover {
-      background: var(--indigo);
-      color: #ffffff;
-      border-color: var(--indigo);
-    }
-
-    /* Child Cell Elements */
-    .child-line {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .child-title {
-      font-size: 0.79rem;
-      font-weight: 600;
-      color: var(--text-main);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      cursor: pointer;
-      flex: 1;
-    }
-
-    .child-title.done-text {
-      text-decoration: line-through;
-      color: var(--text-muted);
-    }
-
-    .child-right-meta {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-shrink: 0;
-    }
-
-    .child-hours {
-      font-size: 0.7rem;
-      font-weight: 600;
-      color: var(--text-sub);
-    }
-
-    .status-dot-btn {
-      font-size: 0.65rem;
-      font-weight: 700;
-      padding: 2px 7px;
-      border-radius: 999px;
-      border: 1px solid transparent;
-      cursor: pointer;
-    }
-
-    .status-todo { background: #f1f5f9; color: #64748b; border-color: #cbd5e1; }
-    .status-doing { background: #eef2ff; color: #4f46e5; border-color: #c7d2fe; }
-    .status-done { background: #ecfdf5; color: #059669; border-color: #a7f3d0; }
-
-    /* Gantt Bars & Pins */
-    .gantt-bar-layer {
+    .bar-layer {
       position: absolute;
       top: 0;
       left: 0;
-      height: 100%;
       width: 100%;
+      height: 30px;
       pointer-events: none;
     }
-
     .parent-span-bar {
       position: absolute;
-      top: 7px;
-      height: 6px;
+      top: 5px;
+      height: 5px;
       border-radius: 999px;
-      opacity: 0.25;
+      opacity: 0.3;
     }
-
     .gantt-bar {
       position: absolute;
-      top: 6px;
+      top: 5px;
       height: 22px;
       border-radius: 6px;
       display: flex;
       align-items: center;
-      padding: 0 8px;
-      font-size: 0.68rem;
+      padding: 0 7px;
+      font-size: 11px;
       font-weight: 700;
       color: #ffffff;
       pointer-events: auto;
       cursor: pointer;
       overflow: hidden;
       z-index: 8;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.12);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.14);
     }
-
-    .gantt-bar.is-done {
-      opacity: 0.45;
-    }
-
+    .gantt-bar.is-done { opacity: 0.42; }
     .gantt-bar-label {
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
-    }
-
-    .cell-interactive {
-      cursor: pointer;
-      justify-content: flex-end;
-      padding-bottom: 3px;
-    }
-
-    .cell-interactive:hover {
-      background: rgba(79, 70, 229, 0.05);
     }
 
     .pin-stack {
@@ -699,227 +500,274 @@
       display: flex;
       flex-direction: column;
       gap: 2px;
-      padding: 0 2px;
     }
-
     .pin-badge {
       width: 100%;
       padding: 2px 4px;
       border-radius: 4px;
-      font-size: 0.62rem;
+      font-size: 10.5px;
       font-weight: 700;
-      line-height: 1.15;
+      line-height: 1.2;
       text-align: center;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
       cursor: pointer;
     }
+    .pin-badge.target { background: var(--warn-soft); color: var(--warn); border: 1px solid var(--warn-border); }
+    .pin-badge.pastpaper { background: var(--purple-soft); color: var(--purple); border: 1px solid var(--purple-border); }
+    .pin-badge.is-done { background: var(--ok-soft); color: var(--ok); border-color: var(--ok-border); }
 
-    .pin-badge.target {
-      background: #fef3c7;
-      color: #92400e;
-      border: 1px solid #f59e0b;
-    }
-
-    .pin-badge.pastpaper {
-      background: #ede9fe;
-      color: #5b21b6;
-      border: 1px solid #8b5cf6;
-    }
-
-    .pin-badge.is-achieved {
-      background: #ecfdf5;
-      color: #065f46;
-      border-color: #10b981;
-    }
-
-    /* Footer Help Bar */
-    .workspace-footer {
-      padding: 8px 16px;
-      background: #f8fafc;
+    /* Left Column Rows */
+    .row-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-      font-size: 0.73rem;
-      color: var(--text-sub);
+      gap: 5px;
     }
-
-    .legend-inline {
+    .row-title-wrap {
       display: flex;
       align-items: center;
-      gap: 14px;
-      flex-wrap: wrap;
+      gap: 6px;
+      min-width: 0;
+      flex: 1;
     }
-
-    /* Modals */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(15, 23, 42, 0.5);
-      backdrop-filter: blur(2px);
-      z-index: 100;
-      display: none;
+    .color-bar {
+      width: 6px;
+      height: 16px;
+      border-radius: 3px;
+      flex: none;
+    }
+    .parent-name {
+      font-size: 13px;
+      font-weight: 800;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      cursor: pointer;
+    }
+    .child-title {
+      font-size: 12.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      cursor: pointer;
+      flex: 1;
+    }
+    .child-title.is-done {
+      text-decoration: line-through;
+      color: var(--ink-muted);
+    }
+    .row-controls {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      flex: none;
+    }
+    .mini-btn {
+      width: 21px;
+      height: 21px;
+      border-radius: 5px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-sub);
+      font-size: 10.5px;
+      display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 16px;
+    }
+    .mini-btn:hover:not(:disabled) { border-color: var(--ink); color: var(--ink); }
+    .mini-btn:disabled { opacity: 0.28; cursor: default; }
+    .mini-add {
+      height: 21px;
+      padding: 0 6px;
+      border-radius: 5px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .mini-add:hover { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+
+    .status-btn {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+    .status-todo { background: var(--surface-sub); color: var(--ink-sub); border-color: var(--border-strong); }
+    .status-doing { background: #eef2ff; color: var(--accent); border-color: #c7d2fe; }
+    .status-done { background: var(--ok-soft); color: var(--ok); border-color: var(--ok-border); }
+
+    /* Hover Tooltip */
+    .float-tip {
+      position: fixed;
+      z-index: 90;
+      pointer-events: none;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      max-width: 280px;
+      box-shadow: var(--shadow-md);
+      line-height: 1.45;
     }
 
-    .modal-backdrop.open {
-      display: flex;
-    }
-
-    .modal-panel {
-      background: #ffffff;
-      border-radius: var(--radius-lg);
-      width: 100%;
-      max-width: 460px;
-      max-height: 90vh;
-      overflow-y: auto;
-      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16);
+    /* Dialogs */
+    dialog {
       border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface);
+      color: var(--ink);
+      padding: 0;
+      width: min(460px, calc(100vw - 24px));
+      max-height: calc(100dvh - 32px);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
     }
-
-    .modal-header {
-      padding: 14px 18px;
+    dialog::backdrop {
+      background: rgba(15, 23, 42, 0.48);
+      backdrop-filter: blur(2px);
+    }
+    .dlg-shell {
+      display: flex;
+      flex-direction: column;
+      max-height: calc(100dvh - 32px);
+    }
+    .dlg-head {
+      padding: 13px 16px;
       border-bottom: 1px solid var(--border);
+      background: var(--surface-sub);
       display: flex;
       align-items: center;
       justify-content: space-between;
     }
-
-    .modal-title {
-      font-size: 0.96rem;
-      font-weight: 800;
+    .dlg-title { font-size: 14.5px; font-weight: 800; }
+    .dlg-close {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      font-size: 16px;
+      color: var(--ink-sub);
+      display: grid;
+      place-items: center;
     }
-
-    .close-btn {
-      background: none;
-      border: none;
-      font-size: 1.25rem;
-      color: var(--text-sub);
-      cursor: pointer;
-      padding: 2px 6px;
-    }
-
-    .modal-body {
-      padding: 16px 18px;
+    .dlg-close:hover { background: var(--border); color: var(--ink); }
+    .dlg-body {
+      padding: 16px;
+      overflow-y: auto;
       display: flex;
       flex-direction: column;
       gap: 12px;
     }
-
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-
-    .form-group {
+    .dlg-foot {
+      padding: 11px 16px;
+      border-top: 1px solid var(--border);
+      background: var(--surface-sub);
       display: flex;
-      flex-direction: column;
-      gap: 4px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
     }
+    .dlg-foot-right { display: flex; gap: 8px; margin-left: auto; }
 
-    .form-label {
-      font-size: 0.76rem;
-      font-weight: 700;
-      color: var(--text-sub);
-    }
-
-    .form-input,
-    .form-select {
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .field-label { display: block; font-size: 12px; font-weight: 700; color: var(--ink-sub); margin-bottom: 4px; }
+    .input, .select, .textarea {
+      width: 100%;
+      min-width: 0;
       padding: 8px 10px;
       border-radius: var(--radius-sm);
       border: 1px solid var(--border-strong);
-      font-size: 0.86rem;
-      color: var(--text-main);
-      background: #ffffff;
-      width: 100%;
+      background: var(--surface);
+      font-size: 13.5px;
+      outline: none;
     }
-
-    .color-picker-row {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
+    .input:focus, .select:focus, .textarea:focus {
+      border-color: var(--accent);
     }
-
-    .color-swatch {
-      width: 26px;
-      height: 26px;
+    .textarea {
+      min-height: 110px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11.5px;
+      resize: vertical;
+    }
+    .color-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .swatch {
+      width: 24px;
+      height: 24px;
       border-radius: 6px;
       cursor: pointer;
       border: 2px solid transparent;
     }
-
-    .color-swatch.selected {
-      border-color: var(--text-main);
-      transform: scale(1.1);
-    }
-
-    .checkbox-row {
+    .swatch.selected { border-color: var(--ink); transform: scale(1.1); }
+    .shift-row {
       display: flex;
       align-items: center;
-      gap: 8px;
-      font-size: 0.84rem;
-      font-weight: 600;
-      padding-top: 4px;
-      cursor: pointer;
-    }
-
-    .modal-footer {
-      padding: 12px 18px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      background: #f8fafc;
-    }
-
-    .modal-footer-right {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-left: auto;
-    }
-
-    .toast-container {
-      position: fixed;
-      bottom: 18px;
-      right: 18px;
-      z-index: 200;
-      display: flex;
-      flex-direction: column;
       gap: 6px;
     }
-
-    .toast {
-      background: var(--slate);
-      color: #ffffff;
-      padding: 9px 14px;
-      border-radius: var(--radius-sm);
-      font-size: 0.8rem;
+    .check-row {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 13px;
       font-weight: 600;
+      cursor: pointer;
+    }
+    .data-box {
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-sub);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
     }
 
     .empty-box {
-      padding: 36px 20px;
+      padding: 36px 16px;
       text-align: center;
-      color: var(--text-sub);
-      font-size: 0.85rem;
+      color: var(--ink-muted);
+      font-size: 13px;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 22px;
+      transform: translateX(-50%) translateY(14px);
+      background: #0f172a;
+      color: #ffffff;
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 12.5px;
       font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s, transform 0.18s;
+      z-index: 200;
+      white-space: nowrap;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 720px) {
+      :root { --left-col: 185px; --week-col: 72px; }
+      .main { padding: 12px 10px 32px; }
+      .brand-title { font-size: 14px; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Header -->
-  <header class="app-header">
-    <div class="header-inner">
-      <div class="goal-area" id="headerGoalArea" title="タップして基本設定を編集">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" id="headerGoalArea">
         <div class="brand-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24">
             <rect x="3" y="4" width="18" height="17" rx="2.5" ry="2.5"></rect>
@@ -931,1237 +779,1172 @@
             <line x1="7" y1="19" x2="15" y2="19" stroke-width="2.3"></line>
           </svg>
         </div>
-        <h1 class="exam-title" id="headerExamName">学習計画</h1>
-        <span class="exam-sub-meta" id="headerExamMeta">----/--/--</span>
+        <div style="min-width:0;">
+          <h1 class="brand-title" id="headerExamName">学習計画</h1>
+          <div class="brand-meta" id="headerExamMeta">----/--/--</div>
+        </div>
       </div>
 
       <div class="header-actions">
-        <button type="button" class="btn btn-ghost" id="btnOpenSettings">基本設定</button>
-        <button type="button" class="btn btn-ghost" id="btnOpenParentModal">＋ 親タスク</button>
-        <button type="button" class="btn btn-primary" id="btnOpenTaskModal">＋ 子タスク</button>
-        <button type="button" class="btn btn-ghost" id="btnOpenMilestoneModal">＋ 期日目標・過去問</button>
-        <button type="button" class="btn btn-ghost" id="btnOpenBackupModal">データ</button>
+        <button type="button" class="btn btn-dark-ghost" id="btnOpenSettings">基本設定</button>
+        <button type="button" class="btn btn-primary" id="btnOpenData">💾 データ</button>
       </div>
     </div>
   </header>
 
-  <main class="main-container">
-    <!-- 3 Essential Reverse-Calculation Cards -->
-    <section class="summary-grid">
-      <div class="metric-card">
-        <div class="metric-left">
-          <span class="metric-label">試験までの残り日数</span>
-          <div class="metric-value-row">
-            <span class="metric-value" id="summaryDaysLeft">--</span>
-            <span class="metric-unit">日</span>
-          </div>
-        </div>
-        <div class="metric-right">
-          <span class="badge badge-neutral" id="summaryWeeksLeft">--週</span>
-          <span class="metric-sub" id="summaryStartToEnd">--</span>
-        </div>
+  <main class="main">
+    <!-- Compact Summary -->
+    <section class="summary-strip">
+      <div class="summary-stat">
+        <span class="summary-label">試験まで</span>
+        <span class="summary-num" id="sumDays">--</span>
+        <span class="summary-sub" id="sumWeeks">日</span>
       </div>
-
-      <div class="metric-card">
-        <div class="metric-left">
-          <span class="metric-label">本番までの残り勉強可能時間</span>
-          <div class="metric-value-row">
-            <span class="metric-value" id="summaryAvailableHours">--</span>
-            <span class="metric-unit">時間</span>
-          </div>
-        </div>
-        <div class="metric-right">
-          <span class="badge badge-ok" id="summaryWeeklyHoursBadge">週 --h 設定</span>
-          <span class="metric-sub" id="summaryDailyAvg">1日平均 --h</span>
-        </div>
-      </div>
-
-      <div class="metric-card">
-        <div class="metric-left">
-          <span class="metric-label">未完了タスクの予定時間合計</span>
-          <div class="metric-value-row">
-            <span class="metric-value" id="summaryRemainingTaskHours">--</span>
-            <span class="metric-unit">時間</span>
-          </div>
-        </div>
-        <div class="metric-right">
-          <span class="badge" id="summaryBalanceBadge">--</span>
-          <span class="metric-sub" id="summaryTotalTaskHours">全計画 --h / 完了 --h</span>
-        </div>
+      <div class="progress-wrap">
+        <span class="summary-label">進捗</span>
+        <div class="progress-bar"><div class="progress-fill" id="sumProgressBar" style="width:0%;"></div></div>
+        <span class="summary-sub" id="sumProgressText">0 / 0</span>
       </div>
     </section>
 
-    <!-- Main Hierarchical Gantt Chart -->
-    <section class="workspace-card">
-      <div class="workspace-toolbar">
+    <!-- This Week Focus -->
+    <details class="focus-box" id="focusBox" open>
+      <summary>
+        <span><span class="caret">▸</span>今週のフォーカス</span>
+        <span id="focusCountBadge" class="summary-sub">0件</span>
+      </summary>
+      <div class="focus-body" id="focusBody"></div>
+    </details>
+
+    <!-- Gantt Chart -->
+    <section class="workspace">
+      <div class="toolbar">
         <div class="filter-pills" id="subjectFilterContainer"></div>
-
         <div class="toolbar-right">
-          <select class="select-control" id="statusFilterSelect" aria-label="ステータス絞り込み">
-            <option value="ALL">すべて表示</option>
-            <option value="UNFINISHED">未完了のみ</option>
-            <option value="doing">進行中のみ</option>
-            <option value="done">完了のみ</option>
+          <select class="select-sm" id="statusFilterSelect" aria-label="状態フィルタ">
+            <option value="ALL">すべて</option>
+            <option value="UNFINISHED">未完了</option>
+            <option value="doing">進行中</option>
+            <option value="done">完了</option>
           </select>
-          <button type="button" class="btn btn-outline btn-sm" id="btnScrollCurrentWeek">今週へ移動</button>
+          <button type="button" class="btn btn-outline btn-sm" id="btnScrollCurrentWeek">今週へ</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btnAddParent">＋ 親タスク</button>
         </div>
       </div>
 
-      <div class="gantt-scroll-container" id="ganttScrollContainer">
+      <div class="gantt-scroll" id="ganttScroll">
         <div class="gantt-table" id="ganttTable"></div>
-      </div>
-
-      <div class="workspace-footer">
-        <div class="legend-inline">
-          <span><strong>🎯 期日目標</strong>（到達デッドライン）</span>
-          <span><strong>📝 過去問・模試</strong>（実施予定と結果）</span>
-          <span><strong>週の下の時間</strong>：その週の予定負荷（週の上限超過時は赤表示）</span>
-        </div>
-        <div>週のマス目をタップして目標・過去問ピンを配置</div>
       </div>
     </section>
   </main>
 
-  <!-- Modal 1: Exam & Time Settings -->
-  <div class="modal-backdrop" id="settingsModal">
-    <div class="modal-panel">
-      <div class="modal-header">
-        <h3 class="modal-title">基本設定</h3>
-        <button type="button" class="close-btn" data-close="settingsModal">&times;</button>
+  <div id="floatTip" class="float-tip hidden"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Dialog: Settings -->
+  <dialog id="settingsDialog">
+    <div class="dlg-shell">
+      <div class="dlg-head">
+        <h3 class="dlg-title">基本設定</h3>
+        <button type="button" class="dlg-close" data-close="settingsDialog" aria-label="閉じる">✕</button>
       </div>
       <form id="settingsForm">
-        <div class="modal-body">
-          <div class="form-group">
-            <label class="form-label" for="inputExamName">大目標（試験名・ゴール）</label>
-            <input type="text" class="form-input" id="inputExamName" required placeholder="例：資格試験 合格">
-          </div>
-          <div class="form-group">
-            <label class="form-label" for="inputTargetScore">全体目標・マイルストーン方針</label>
-            <input type="text" class="form-input" id="inputTargetScore" placeholder="例：合格ライン・到達目標メモ">
+        <div class="dlg-body">
+          <div>
+            <label class="field-label" for="inputExamName">試験名・目標</label>
+            <input type="text" class="input" id="inputExamName" required>
           </div>
           <div class="form-row">
-            <div class="form-group">
-              <label class="form-label" for="inputStartDate">計画開始日</label>
-              <input type="date" class="form-input" id="inputStartDate" required>
+            <div>
+              <label class="field-label" for="inputStartDate">開始日</label>
+              <input type="date" class="input" id="inputStartDate" required>
             </div>
-            <div class="form-group">
-              <label class="form-label" for="inputExamDate">試験日（ターゲット日）</label>
-              <input type="date" class="form-input" id="inputExamDate" required>
+            <div>
+              <label class="field-label" for="inputExamDate">試験日</label>
+              <input type="date" class="input" id="inputExamDate" required>
             </div>
-          </div>
-          <div class="form-group">
-            <label class="form-label" for="inputWeeklyHours">週あたりの勉強可能時間 (h)</label>
-            <input type="number" step="0.5" min="1" max="120" class="form-input" id="inputWeeklyHours" required>
           </div>
         </div>
-        <div class="modal-footer">
-          <div class="modal-footer-right">
-            <button type="button" class="btn btn-outline" data-close="settingsModal">キャンセル</button>
-            <button type="submit" class="btn btn-primary">保存</button>
+        <div class="dlg-foot">
+          <div class="dlg-foot-right">
+            <button type="button" class="btn btn-outline btn-sm" data-close="settingsDialog">キャンセル</button>
+            <button type="submit" class="btn btn-primary btn-sm">保存</button>
           </div>
         </div>
       </form>
     </div>
-  </div>
+  </dialog>
 
-  <!-- Modal 2: Parent Task (Category / Subject & Goal) -->
-  <div class="modal-backdrop" id="parentModal">
-    <div class="modal-panel">
-      <div class="modal-header">
-        <h3 class="modal-title" id="parentModalTitle">親タスク（科目・試験区分）</h3>
-        <button type="button" class="close-btn" data-close="parentModal">&times;</button>
+  <!-- Dialog: Parent Task -->
+  <dialog id="parentDialog">
+    <div class="dlg-shell">
+      <div class="dlg-head">
+        <h3 class="dlg-title" id="parentDialogTitle">親タスク</h3>
+        <button type="button" class="dlg-close" data-close="parentDialog" aria-label="閉じる">✕</button>
       </div>
       <form id="parentForm">
         <input type="hidden" id="inputParentId">
-        <div class="modal-body">
-          <div class="form-group">
-            <label class="form-label" for="inputParentSubject">科目・分野・試験区分</label>
-            <input type="text" class="form-input" id="inputParentSubject" required placeholder="例：科目名・分野名">
+        <div class="dlg-body">
+          <div>
+            <label class="field-label" for="inputParentSubject">科目・区分</label>
+            <input type="text" class="input" id="inputParentSubject" required>
           </div>
-          <div class="form-group">
-            <label class="form-label" for="inputParentGoalTitle">到達目標・合格ライン</label>
-            <input type="text" class="form-input" id="inputParentGoalTitle" required placeholder="例：7割以上安定 / 時間内完答">
+          <div>
+            <label class="field-label" for="inputParentGoal">目標メモ（任意）</label>
+            <input type="text" class="input" id="inputParentGoal">
           </div>
-          <div class="form-group">
-            <label class="form-label">カラー</label>
-            <div class="color-picker-row" id="parentColorSwatches"></div>
+          <div>
+            <span class="field-label">カラー</span>
+            <div class="color-row" id="parentColorSwatches"></div>
           </div>
         </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-danger" id="btnDeleteParent" style="display:none;">削除</button>
-          <div class="modal-footer-right">
-            <button type="button" class="btn btn-outline" data-close="parentModal">キャンセル</button>
-            <button type="submit" class="btn btn-primary">保存</button>
+        <div class="dlg-foot">
+          <button type="button" class="btn btn-danger btn-sm hidden" id="btnDeleteParent">削除</button>
+          <div class="dlg-foot-right">
+            <button type="button" class="btn btn-outline btn-sm" data-close="parentDialog">キャンセル</button>
+            <button type="submit" class="btn btn-primary btn-sm">保存</button>
           </div>
         </div>
       </form>
     </div>
-  </div>
+  </dialog>
 
-  <!-- Modal 3: Child Task (Study Action) -->
-  <div class="modal-backdrop" id="taskModal">
-    <div class="modal-panel">
-      <div class="modal-header">
-        <h3 class="modal-title" id="taskModalTitle">子タスク（具体的な勉強内容）</h3>
-        <button type="button" class="close-btn" data-close="taskModal">&times;</button>
+  <!-- Dialog: Child Task -->
+  <dialog id="taskDialog">
+    <div class="dlg-shell">
+      <div class="dlg-head">
+        <h3 class="dlg-title" id="taskDialogTitle">子タスク</h3>
+        <button type="button" class="dlg-close" data-close="taskDialog" aria-label="閉じる">✕</button>
       </div>
       <form id="taskForm">
         <input type="hidden" id="inputTaskId">
-        <div class="modal-body">
-          <div class="form-group">
-            <label class="form-label" for="inputTaskParentId">親タスク（科目・区分）</label>
-            <select class="form-select" id="inputTaskParentId" required></select>
+        <div class="dlg-body">
+          <div>
+            <label class="field-label" for="inputTaskParentId">親タスク</label>
+            <select class="select" id="inputTaskParentId" required></select>
           </div>
-
-          <div class="form-group">
-            <label class="form-label" for="inputTaskTitle">具体的な勉強内容・教材</label>
-            <input type="text" class="form-input" id="inputTaskTitle" required placeholder="例：テキスト精読・過去問演習">
+          <div>
+            <label class="field-label" for="inputTaskTitle">内容</label>
+            <input type="text" class="input" id="inputTaskTitle" required>
           </div>
-
           <div class="form-row">
-            <div class="form-group">
-              <label class="form-label" for="inputTaskStartWeek">開始週</label>
-              <select class="form-select" id="inputTaskStartWeek" required></select>
+            <div>
+              <label class="field-label" for="inputTaskStartWeek">開始週</label>
+              <select class="select" id="inputTaskStartWeek" required></select>
             </div>
-            <div class="form-group">
-              <label class="form-label" for="inputTaskEndWeek">終了週</label>
-              <select class="form-select" id="inputTaskEndWeek" required></select>
+            <div>
+              <label class="field-label" for="inputTaskEndWeek">終了週</label>
+              <select class="select" id="inputTaskEndWeek" required></select>
             </div>
           </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label" for="inputTaskHours">予定時間合計 (h)</label>
-              <input type="number" step="0.5" min="0.5" max="500" class="form-input" id="inputTaskHours" required>
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="inputTaskStatus">ステータス</label>
-              <select class="form-select" id="inputTaskStatus">
-                <option value="todo">未着手</option>
-                <option value="doing">進行中</option>
-                <option value="done">完了</option>
-              </select>
-            </div>
+          <div class="shift-row">
+            <span class="field-label" style="margin:0;">期間ずらし:</span>
+            <button type="button" class="btn btn-outline btn-sm" id="btnShiftBack">← 1週前へ</button>
+            <button type="button" class="btn btn-outline btn-sm" id="btnShiftForward">1週後へ →</button>
+          </div>
+          <div>
+            <label class="field-label" for="inputTaskStatus">ステータス</label>
+            <select class="select" id="inputTaskStatus">
+              <option value="todo">未着手</option>
+              <option value="doing">進行中</option>
+              <option value="done">完了</option>
+            </select>
           </div>
         </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-danger" id="btnDeleteTask" style="display:none;">削除</button>
-          <div class="modal-footer-right">
-            <button type="button" class="btn btn-outline" data-close="taskModal">キャンセル</button>
-            <button type="submit" class="btn btn-primary">保存</button>
+        <div class="dlg-foot">
+          <button type="button" class="btn btn-danger btn-sm hidden" id="btnDeleteTask">削除</button>
+          <div class="dlg-foot-right">
+            <button type="button" class="btn btn-outline btn-sm" data-close="taskDialog">キャンセル</button>
+            <button type="submit" class="btn btn-primary btn-sm">保存</button>
           </div>
         </div>
       </form>
     </div>
-  </div>
+  </dialog>
 
-  <!-- Modal 4: Milestone / Past Paper Pin -->
-  <div class="modal-backdrop" id="milestoneModal">
-    <div class="modal-panel">
-      <div class="modal-header">
-        <h3 class="modal-title" id="milestoneModalTitle">期日目標・過去問ピン</h3>
-        <button type="button" class="close-btn" data-close="milestoneModal">&times;</button>
+  <!-- Dialog: Milestone / Pin -->
+  <dialog id="milestoneDialog">
+    <div class="dlg-shell">
+      <div class="dlg-head">
+        <h3 class="dlg-title" id="milestoneDialogTitle">期日目標・過去問ピン</h3>
+        <button type="button" class="dlg-close" data-close="milestoneDialog" aria-label="閉じる">✕</button>
       </div>
       <form id="milestoneForm">
         <input type="hidden" id="inputMilestoneId">
-        <div class="modal-body">
-          <div class="form-group">
-            <label class="form-label" for="inputMilestoneTargetLink">配置する行（親タスク または 子タスク）</label>
-            <select class="form-select" id="inputMilestoneTargetLink" required></select>
+        <div class="dlg-body">
+          <div>
+            <label class="field-label" for="inputMilestoneLink">配置する行</label>
+            <select class="select" id="inputMilestoneLink" required></select>
           </div>
-
           <div class="form-row">
-            <div class="form-group">
-              <label class="form-label" for="inputMilestoneKind">種別</label>
-              <select class="form-select" id="inputMilestoneKind">
-                <option value="target">🎯 期日目標（ここまで達成）</option>
-                <option value="pastpaper">📝 過去問・模試を解く</option>
+            <div>
+              <label class="field-label" for="inputMilestoneKind">種別</label>
+              <select class="select" id="inputMilestoneKind">
+                <option value="target">🎯 期日目標</option>
+                <option value="pastpaper">📝 過去問・模試</option>
               </select>
             </div>
-            <div class="form-group">
-              <label class="form-label" for="inputMilestoneWeek">対象の週</label>
-              <select class="form-select" id="inputMilestoneWeek" required></select>
+            <div>
+              <label class="field-label" for="inputMilestoneWeek">対象の週</label>
+              <select class="select" id="inputMilestoneWeek" required></select>
             </div>
           </div>
-
-          <div class="form-group">
-            <label class="form-label" for="inputMilestoneTitle">目標・実施内容</label>
-            <input type="text" class="form-input" id="inputMilestoneTitle" required placeholder="例：過去問演習 / 1周完了">
+          <div>
+            <label class="field-label" for="inputMilestoneTitle">内容</label>
+            <input type="text" class="input" id="inputMilestoneTitle" required>
           </div>
-
-          <div class="form-group">
-            <label class="form-label" for="inputMilestoneActualRate">結果・スコア記録（任意）</label>
-            <input type="text" class="form-input" id="inputMilestoneActualRate" placeholder="例：75% / クリア">
+          <div>
+            <label class="field-label" for="inputMilestoneResult">結果メモ（任意）</label>
+            <input type="text" class="input" id="inputMilestoneResult" placeholder="例: 75% / クリア">
           </div>
-
-          <label class="checkbox-row">
+          <label class="check-row">
             <input type="checkbox" id="inputMilestoneDone">
-            <span>達成済み（完了）にする</span>
+            <span>達成済みにする</span>
           </label>
         </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-danger" id="btnDeleteMilestone" style="display:none;">削除</button>
-          <div class="modal-footer-right">
-            <button type="button" class="btn btn-outline" data-close="milestoneModal">キャンセル</button>
-            <button type="submit" class="btn btn-primary">保存</button>
+        <div class="dlg-foot">
+          <button type="button" class="btn btn-danger btn-sm hidden" id="btnDeleteMilestone">削除</button>
+          <div class="dlg-foot-right">
+            <button type="button" class="btn btn-outline btn-sm" data-close="milestoneDialog">キャンセル</button>
+            <button type="submit" class="btn btn-primary btn-sm">保存</button>
           </div>
         </div>
       </form>
     </div>
-  </div>
+  </dialog>
 
-  <!-- Modal 5: Data Backup / Restore -->
-  <div class="modal-backdrop" id="backupModal">
-    <div class="modal-panel">
-      <div class="modal-header">
-        <h3 class="modal-title">データ管理</h3>
-        <button type="button" class="close-btn" data-close="backupModal">&times;</button>
+  <!-- Dialog: Data (Gemini JSON Workflow + File Backup) -->
+  <dialog id="dataDialog">
+    <div class="dlg-shell">
+      <div class="dlg-head">
+        <h3 class="dlg-title">データ管理（JSON）</h3>
+        <button type="button" class="dlg-close" data-close="dataDialog" aria-label="閉じる">✕</button>
       </div>
-      <div class="modal-body">
-        <div class="form-group">
-          <label class="form-label">バックアップ書き出し (JSON)</label>
-          <button type="button" class="btn btn-primary" id="btnExportJson">JSONファイルを書き出す</button>
+      <div class="dlg-body">
+        <div class="data-box">
+          <strong style="font-size:13px;">Gemini連携（コピー＆貼り付け）</strong>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary btn-sm" id="btnCopyJson">📋 現在のJSONをコピー</button>
+            <button type="button" class="btn btn-outline btn-sm" id="btnApplyJsonText">📥 下のJSONを反映</button>
+          </div>
+          <textarea id="jsonTextarea" class="textarea" placeholder="Geminiから返ってきたJSONをここに貼り付けて「下のJSONを反映」"></textarea>
         </div>
-        <div class="form-group">
-          <label class="form-label" for="inputImportJson">バックアップ読み込み (JSON)</label>
-          <input type="file" accept=".json,application/json" class="form-input" id="inputImportJson">
+
+        <div class="data-box">
+          <strong style="font-size:13px;">ファイル入出力</strong>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline btn-sm" id="btnExportJson">JSONを書き出す</button>
+            <button type="button" class="btn btn-outline btn-sm" id="btnImportJsonTrigger">JSONファイルから復元</button>
+            <input type="file" id="inputImportJson" accept=".json,application/json" class="hidden">
+          </div>
         </div>
       </div>
-      <div class="modal-footer">
-        <div class="modal-footer-right">
-          <button type="button" class="btn btn-outline" data-close="backupModal">閉じる</button>
+      <div class="dlg-foot">
+        <div class="dlg-foot-right">
+          <button type="button" class="btn btn-outline btn-sm" data-close="dataDialog">閉じる</button>
         </div>
       </div>
     </div>
-  </div>
+  </dialog>
 
-  <div class="toast-container" id="toastContainer"></div>
+  <!-- Dialog: Confirm Delete -->
+  <dialog id="confirmDialog">
+    <div class="dlg-shell">
+      <div class="dlg-head">
+        <h3 class="dlg-title" id="confirmTitle">削除の確認</h3>
+        <button type="button" class="dlg-close" data-close="confirmDialog" aria-label="閉じる">✕</button>
+      </div>
+      <div class="dlg-body">
+        <p id="confirmMessage" style="font-size:13.5px;"></p>
+      </div>
+      <div class="dlg-foot">
+        <div class="dlg-foot-right">
+          <button type="button" class="btn btn-outline btn-sm" data-close="confirmDialog">キャンセル</button>
+          <button type="button" class="btn btn-danger-fill btn-sm" id="btnConfirmOk">削除する</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
 
   <script>
-    (function() {
-      const DB_NAME = 'StudyPlanCleanDB_v1';
-      const DB_VERSION = 1;
-      const STORE_NAME = 'appState';
-      const STATE_KEY = 'cleanStudyPlan_v1';
+  (() => {
+    const DB_NAME = 'StudyPlanCleanDB_v1';
+    const DB_VERSION = 1;
+    const STORE_NAME = 'appState';
+    const STATE_KEY = 'cleanStudyPlan_v1';
+    const PALETTE = ['#4f46e5', '#0284c7', '#059669', '#d97706', '#e11d48', '#7c3aed', '#0d9488', '#475569'];
 
-      const PALETTE = [
-        '#4f46e5', '#0284c7', '#059669', '#d97706',
-        '#e11d48', '#7c3aed', '#0d9488', '#475569'
-      ];
+    let state = null;
+    let weeksList = [];
+    let selectedSubjectFilter = 'ALL';
+    let selectedStatusFilter = 'ALL';
+    let selectedColor = PALETTE[0];
+    let pendingConfirmAction = null;
+    let toastTimer = null;
 
-      let state = null;
-      let weeksList = [];
-      let selectedSubjectFilter = 'ALL';
-      let selectedStatusFilter = 'ALL';
-      let selectedColor = PALETTE[0];
-      let memoryFallback = null;
+    const $ = (id) => document.getElementById(id);
 
-      function toDateStr(d) {
-        const y = d.getFullYear();
-        const m = String(d.getMonth() + 1).padStart(2, '0');
-        const day = String(d.getDate()).padStart(2, '0');
-        return `${y}-${m}-${day}`;
-      }
+    function toDateStr(d) {
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    }
 
-      function parseDateLocal(str) {
-        if (!str) return new Date();
-        const parts = str.split('-').map(Number);
-        return new Date(parts[0], (parts[1] || 1) - 1, parts[2] || 1);
-      }
+    function parseDateLocal(str) {
+      if (!str) return new Date();
+      const p = str.split('-').map(Number);
+      return new Date(p[0], (p[1] || 1) - 1, p[2] || 1);
+    }
 
-      function getMonday(d) {
-        const copy = new Date(d.getFullYear(), d.getMonth(), d.getDate());
-        const day = copy.getDay();
-        const diff = day === 0 ? -6 : 1 - day;
-        copy.setDate(copy.getDate() + diff);
-        return copy;
-      }
+    function getMonday(d) {
+      const copy = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+      const diff = copy.getDay() === 0 ? -6 : 1 - copy.getDay();
+      copy.setDate(copy.getDate() + diff);
+      return copy;
+    }
 
-      function addDays(d, days) {
-        const copy = new Date(d.getFullYear(), d.getMonth(), d.getDate());
-        copy.setDate(copy.getDate() + days);
-        return copy;
-      }
+    function addDays(d, days) {
+      const copy = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+      copy.setDate(copy.getDate() + days);
+      return copy;
+    }
 
-      function buildDefaultState() {
-        const todayMon = getMonday(new Date());
-        const defaultExamDate = addDays(todayMon, 7 * 16 + 6);
-        return {
-          exam: {
-            name: '学習計画',
-            startDate: toDateStr(todayMon),
-            examDate: toDateStr(defaultExamDate),
-            weeklyHours: 10,
-            targetNote: ''
-          },
-          parents: [],
-          tasks: [],
-          milestones: []
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function showToast(msg) {
+      const t = $('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+    }
+
+    function buildDefaultState() {
+      const mon = getMonday(new Date());
+      return {
+        exam: {
+          name: '学習計画',
+          startDate: toDateStr(mon),
+          examDate: toDateStr(addDays(mon, 7 * 16 + 6)),
+          weeklyHours: 10,
+          targetNote: ''
+        },
+        parents: [],
+        tasks: [],
+        milestones: []
+      };
+    }
+
+    function normalizeState(raw) {
+      const def = buildDefaultState();
+      if (!raw || !raw.exam || !Array.isArray(raw.parents)) return def;
+      return {
+        exam: { ...def.exam, ...raw.exam },
+        parents: raw.parents.map((p) => ({
+          id: String(p.id || ('p_' + Date.now())),
+          subject: String(p.subject || ''),
+          goalTitle: String(p.goalTitle || ''),
+          color: p.color || PALETTE[0],
+          collapsed: Boolean(p.collapsed)
+        })),
+        tasks: Array.isArray(raw.tasks) ? raw.tasks.map((t) => ({
+          id: String(t.id || ('t_' + Date.now())),
+          parentId: String(t.parentId || ''),
+          title: String(t.title || ''),
+          startWeek: String(t.startWeek || toDateStr(getMonday(new Date()))),
+          endWeek: String(t.endWeek || toDateStr(getMonday(new Date()))),
+          hours: t.hours !== undefined ? Number(t.hours) : 0,
+          status: ['todo', 'doing', 'done'].includes(t.status) ? t.status : 'todo'
+        })) : [],
+        milestones: Array.isArray(raw.milestones) ? raw.milestones.map((m) => ({
+          id: String(m.id || ('m_' + Date.now())),
+          linkType: m.linkType === 'child' ? 'child' : 'parent',
+          linkId: String(m.linkId || ''),
+          kind: m.kind === 'pastpaper' ? 'pastpaper' : 'target',
+          week: String(m.week || toDateStr(getMonday(new Date()))),
+          title: String(m.title || ''),
+          resultText: String(m.resultText || ''),
+          done: Boolean(m.done)
+        })) : []
+      };
+    }
+
+    function openDB() {
+      return new Promise((resolve, reject) => {
+        if (!window.indexedDB) { reject(new Error('no idb')); return; }
+        const req = indexedDB.open(DB_NAME, DB_VERSION);
+        req.onupgradeneeded = (e) => {
+          const db = e.target.result;
+          if (!db.objectStoreNames.contains(STORE_NAME)) db.createObjectStore(STORE_NAME);
         };
-      }
+        req.onsuccess = (e) => resolve(e.target.result);
+        req.onerror = () => reject(req.error);
+      });
+    }
 
-      function normalizeState(raw) {
-        const def = buildDefaultState();
-        if (!raw || !raw.exam || !Array.isArray(raw.parents)) return def;
-        if (!Array.isArray(raw.tasks)) raw.tasks = [];
-        if (!Array.isArray(raw.milestones)) raw.milestones = [];
-        return raw;
-      }
-
-      function openDatabase() {
-        return new Promise((resolve, reject) => {
-          try {
-            if (!window.indexedDB) {
-              reject(new Error('IndexedDB unavailable'));
-              return;
-            }
-            const req = window.indexedDB.open(DB_NAME, DB_VERSION);
-            req.onupgradeneeded = function(e) {
-              const db = e.target.result;
-              if (!db.objectStoreNames.contains(STORE_NAME)) {
-                db.createObjectStore(STORE_NAME);
-              }
-            };
-            req.onsuccess = (e) => resolve(e.target.result);
-            req.onerror = () => reject(req.error);
-          } catch (err) {
-            reject(err);
-          }
+    async function loadState() {
+      try {
+        const db = await openDB();
+        return await new Promise((resolve) => {
+          const tx = db.transaction(STORE_NAME, 'readonly');
+          const req = tx.objectStore(STORE_NAME).get(STATE_KEY);
+          req.onsuccess = () => resolve(normalizeState(req.result));
+          req.onerror = () => resolve(buildDefaultState());
         });
-      }
-
-      async function loadState() {
+      } catch {
         try {
-          const db = await openDatabase();
-          return await new Promise((resolve) => {
-            const tx = db.transaction(STORE_NAME, 'readonly');
-            const store = tx.objectStore(STORE_NAME);
-            const req = store.get(STATE_KEY);
-            req.onsuccess = () => resolve(normalizeState(req.result));
-            req.onerror = () => resolve(buildDefaultState());
-          });
-        } catch (_) {
-          try {
-            const raw = window.localStorage.getItem(STATE_KEY);
-            if (raw) return normalizeState(JSON.parse(raw));
-          } catch (_) {}
-          return memoryFallback || buildDefaultState();
-        }
+          const raw = localStorage.getItem(STATE_KEY);
+          if (raw) return normalizeState(JSON.parse(raw));
+        } catch {}
+        return buildDefaultState();
+      }
+    }
+
+    async function saveState() {
+      try {
+        const db = await openDB();
+        await new Promise((resolve, reject) => {
+          const tx = db.transaction(STORE_NAME, 'readwrite');
+          tx.objectStore(STORE_NAME).put(state, STATE_KEY);
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        });
+      } catch {
+        try { localStorage.setItem(STATE_KEY, JSON.stringify(state)); } catch {}
+      }
+    }
+
+    function generateWeeks() {
+      const todayMon = getMonday(new Date());
+      const rawStart = parseDateLocal(state.exam.startDate);
+      const rawExam = parseDateLocal(state.exam.examDate);
+      let startMon = getMonday(rawStart);
+      let endMon = getMonday(rawExam);
+      if (todayMon < startMon) startMon = todayMon;
+      if (endMon < startMon) endMon = addDays(startMon, 7 * 8);
+
+      const list = [];
+      let cur = new Date(startMon);
+      const todayKey = toDateStr(todayMon);
+      const examKey = toDateStr(getMonday(rawExam));
+      let guard = 0;
+
+      while (cur <= endMon && guard < 104) {
+        const key = toDateStr(cur);
+        list.push({
+          key,
+          year: cur.getFullYear(),
+          month: cur.getMonth() + 1,
+          label: `${cur.getMonth() + 1}/${cur.getDate()}`,
+          isCurrent: key === todayKey,
+          isExam: key === examKey
+        });
+        cur = addDays(cur, 7);
+        guard++;
+      }
+      weeksList = list;
+    }
+
+    function renderSummaryAndFocus() {
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      const examDate = parseDateLocal(state.exam.examDate);
+      examDate.setHours(0, 0, 0, 0);
+
+      $('headerExamName').textContent = state.exam.name;
+      $('headerExamMeta').textContent = `目標日 ${state.exam.examDate.replace(/-/g, '/')}`;
+
+      const daysLeft = Math.max(0, Math.ceil((examDate - today) / 86400000));
+      const fullW = Math.floor(daysLeft / 7);
+      const remD = daysLeft % 7;
+      $('sumDays').textContent = String(daysLeft);
+      $('sumWeeks').textContent = `日（${fullW}週${remD}日）`;
+
+      const totalTasks = state.tasks.length;
+      const doneTasks = state.tasks.filter((t) => t.status === 'done').length;
+      const pct = totalTasks ? Math.round((doneTasks / totalTasks) * 100) : 0;
+      $('sumProgressBar').style.width = `${pct}%`;
+      $('sumProgressText').textContent = `${doneTasks} / ${totalTasks} タスク (${pct}%)`;
+
+      // This week & Overdue focus
+      const curMon = toDateStr(getMonday(new Date()));
+      const overdueTasks = state.tasks.filter((t) => t.status !== 'done' && t.endWeek < curMon);
+      const activeTasks = state.tasks.filter((t) => t.startWeek <= curMon && t.endWeek >= curMon);
+      const weekPins = state.milestones.filter((m) => m.week === curMon);
+
+      const totalFocus = overdueTasks.length + activeTasks.length + weekPins.length;
+      $('focusCountBadge').textContent = `${totalFocus}件${overdueTasks.length ? `（期限超過 ${overdueTasks.length}）` : ''}`;
+
+      const body = $('focusBody');
+      if (totalFocus === 0) {
+        body.innerHTML = '<div style="font-size:12.5px;color:var(--ink-muted);">今週対象のタスクはありません</div>';
+        return;
       }
 
-      async function saveState() {
-        memoryFallback = state;
-        try {
-          const db = await openDatabase();
-          await new Promise((resolve, reject) => {
-            const tx = db.transaction(STORE_NAME, 'readwrite');
-            const store = tx.objectStore(STORE_NAME);
-            store.put(state, STATE_KEY);
-            tx.oncomplete = () => resolve();
-            tx.onerror = () => reject(tx.error);
-          });
-        } catch (_) {
-          try {
-            window.localStorage.setItem(STATE_KEY, JSON.stringify(state));
-          } catch (_) {}
-        }
+      const statusLabels = { todo: '未着手', doing: '進行中', done: '完了' };
+      const parentMap = new Map(state.parents.map((p) => [p.id, p]));
+
+      const taskRow = (t, isOverdue) => {
+        const p = parentMap.get(t.parentId);
+        return `
+          <div class="focus-item ${isOverdue ? 'is-overdue' : ''}">
+            <div class="focus-item-left">
+              <span class="color-dot" style="background:${p ? p.color : '#64748b'};"></span>
+              <span class="focus-title" data-edit-task="${t.id}">${escapeHtml(t.title)}</span>
+              ${p ? `<span class="focus-parent">${escapeHtml(p.subject.split('：')[0])}</span>` : ''}
+              ${isOverdue ? `<span class="focus-tag overdue">〜${t.endWeek.slice(5).replace('-', '/')} 超過</span>` : ''}
+            </div>
+            <button type="button" class="status-btn status-${t.status}" data-cycle-status="${t.id}">${statusLabels[t.status]}</button>
+          </div>
+        `;
+      };
+
+      const pinRow = (m) => {
+        const icon = m.kind === 'pastpaper' ? '📝' : '🎯';
+        return `
+          <div class="focus-item">
+            <div class="focus-item-left">
+              <span class="focus-tag pin">${icon} 今週</span>
+              <span class="focus-title" data-edit-pin="${m.id}">${escapeHtml(m.title)}${m.resultText ? ` (${escapeHtml(m.resultText)})` : ''}</span>
+            </div>
+            <button type="button" class="status-btn ${m.done ? 'status-done' : 'status-todo'}" data-toggle-pin="${m.id}">${m.done ? '達成' : '未達成'}</button>
+          </div>
+        `;
+      };
+
+      body.innerHTML = [
+        ...overdueTasks.map((t) => taskRow(t, true)),
+        ...activeTasks.map((t) => taskRow(t, false)),
+        ...weekPins.map((m) => pinRow(m))
+      ].join('');
+
+      body.querySelectorAll('[data-edit-task]').forEach((el) => {
+        el.addEventListener('click', () => openTaskDialog(el.dataset.editTask));
+      });
+      body.querySelectorAll('[data-cycle-status]').forEach((btn) => {
+        btn.addEventListener('click', () => cycleTaskStatus(btn.dataset.cycleStatus));
+      });
+      body.querySelectorAll('[data-edit-pin]').forEach((el) => {
+        el.addEventListener('click', () => openMilestoneDialog(el.dataset.editPin));
+      });
+      body.querySelectorAll('[data-toggle-pin]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const m = state.milestones.find((x) => x.id === btn.dataset.togglePin);
+          if (!m) return;
+          m.done = !m.done;
+          await saveState();
+          renderAll();
+        });
+      });
+    }
+
+    function renderFilters() {
+      const container = $('subjectFilterContainer');
+      if (selectedSubjectFilter !== 'ALL' && !state.parents.some((p) => p.id === selectedSubjectFilter)) {
+        selectedSubjectFilter = 'ALL';
       }
-
-      function showToast(msg) {
-        const container = document.getElementById('toastContainer');
-        const el = document.createElement('div');
-        el.className = 'toast';
-        el.textContent = msg;
-        container.appendChild(el);
-        setTimeout(() => {
-          if (el.parentNode) el.parentNode.removeChild(el);
-        }, 2200);
-      }
-
-      function escapeHtml(str) {
-        return String(str || '')
-          .replace(/&/g, '&amp;')
-          .replace(/</g, '&lt;')
-          .replace(/>/g, '&gt;')
-          .replace(/"/g, '&quot;');
-      }
-
-      function generateWeeks() {
-        const todayMon = getMonday(new Date());
-        const rawStart = parseDateLocal(state.exam.startDate);
-        const rawExam = parseDateLocal(state.exam.examDate);
-
-        let startMon = getMonday(rawStart);
-        let endMon = getMonday(rawExam);
-        if (todayMon < startMon) startMon = todayMon;
-        if (endMon < startMon) endMon = addDays(startMon, 7 * 8);
-
-        const list = [];
-        let cur = new Date(startMon);
-        let safety = 0;
-        const todayMonStr = toDateStr(todayMon);
-        const examMonStr = toDateStr(getMonday(rawExam));
-
-        while (cur <= endMon && safety < 104) {
-          const key = toDateStr(cur);
-          list.push({
-            key,
-            year: cur.getFullYear(),
-            month: cur.getMonth() + 1,
-            day: cur.getDate(),
-            label: `${cur.getMonth() + 1}/${cur.getDate()}`,
-            isCurrent: key === todayMonStr,
-            isExam: key === examMonStr,
-            loadHours: 0
-          });
-          cur = addDays(cur, 7);
-          safety++;
-        }
-
-        state.tasks.forEach(t => {
-          if (t.status === 'done') return;
-          let sIdx = list.findIndex(w => w.key >= t.startWeek);
-          if (sIdx === -1) sIdx = 0;
-          let eIdx = list.findIndex(w => w.key >= t.endWeek);
-          if (eIdx === -1) eIdx = list.length - 1;
-          if (eIdx < sIdx) eIdx = sIdx;
-          const span = eIdx - sIdx + 1;
-          const perWeek = (Number(t.hours) || 0) / span;
-          for (let i = sIdx; i <= eIdx; i++) {
-            list[i].loadHours += perWeek;
-          }
-        });
-
-        weeksList = list;
-      }
-
-      function renderSummary() {
-        const today = new Date();
-        today.setHours(0, 0, 0, 0);
-        const examDate = parseDateLocal(state.exam.examDate);
-        examDate.setHours(0, 0, 0, 0);
-
-        document.getElementById('headerExamName').textContent = state.exam.name;
-        const noteText = state.exam.targetNote ? ` ｜ ${state.exam.targetNote}` : '';
-        document.getElementById('headerExamMeta').textContent = `目標日: ${state.exam.examDate.replace(/-/g, '/')}${noteText}`;
-
-        const diffMs = examDate.getTime() - today.getTime();
-        const daysLeft = Math.max(0, Math.ceil(diffMs / (1000 * 60 * 60 * 24)));
-        const weeksFloat = daysLeft / 7;
-        const fullWeeks = Math.floor(daysLeft / 7);
-        const remDays = daysLeft % 7;
-
-        document.getElementById('summaryDaysLeft').textContent = String(daysLeft);
-        document.getElementById('summaryWeeksLeft').textContent = `${fullWeeks}週${remDays}日`;
-        document.getElementById('summaryStartToEnd').textContent = `${state.exam.startDate.replace(/-/g, '/')} 〜 ${state.exam.examDate.replace(/-/g, '/')}`;
-
-        const weeklyHours = Number(state.exam.weeklyHours) || 0;
-        const availableHours = Math.round(weeksFloat * weeklyHours * 10) / 10;
-        const dailyAvg = Math.round((weeklyHours / 7) * 10) / 10;
-
-        document.getElementById('summaryWeeklyHoursBadge').textContent = `週 ${weeklyHours}h 設定`;
-        document.getElementById('summaryAvailableHours').textContent = String(availableHours);
-        document.getElementById('summaryDailyAvg').textContent = `1日平均 ${dailyAvg}h`;
-
-        let totalPlanned = 0;
-        let completedHours = 0;
-        let remainingTaskHours = 0;
-
-        state.tasks.forEach(t => {
-          const h = Number(t.hours) || 0;
-          totalPlanned += h;
-          if (t.status === 'done') {
-            completedHours += h;
-          } else {
-            remainingTaskHours += h;
-          }
-        });
-
-        remainingTaskHours = Math.round(remainingTaskHours * 10) / 10;
-        completedHours = Math.round(completedHours * 10) / 10;
-        totalPlanned = Math.round(totalPlanned * 10) / 10;
-
-        document.getElementById('summaryRemainingTaskHours').textContent = String(remainingTaskHours);
-        document.getElementById('summaryTotalTaskHours').textContent = `全計画 ${totalPlanned}h / 完了 ${completedHours}h`;
-
-        const balance = Math.round((availableHours - remainingTaskHours) * 10) / 10;
-        const balanceBadge = document.getElementById('summaryBalanceBadge');
-        if (balance >= 0) {
-          balanceBadge.className = 'badge badge-ok';
-          balanceBadge.textContent = `残り時間に対し +${balance}h 余裕`;
-        } else {
-          balanceBadge.className = 'badge badge-over';
-          balanceBadge.textContent = `残り時間に対し ${balance}h 超過`;
-        }
-      }
-
-      function renderSubjectFilters() {
-        const container = document.getElementById('subjectFilterContainer');
-        if (selectedSubjectFilter !== 'ALL' && !state.parents.some(p => p.id === selectedSubjectFilter)) {
-          selectedSubjectFilter = 'ALL';
-        }
-
-        let html = `<button type="button" class="filter-chip ${selectedSubjectFilter === 'ALL' ? 'active' : ''}" data-parent-filter="ALL">すべて</button>`;
-        state.parents.forEach(p => {
-          const active = selectedSubjectFilter === p.id ? 'active' : '';
-          html += `<button type="button" class="filter-chip ${active}" data-parent-filter="${p.id}">${escapeHtml(p.subject)}</button>`;
-        });
-        container.innerHTML = html;
-
-        container.querySelectorAll('.filter-chip').forEach(btn => {
-          btn.addEventListener('click', () => {
-            selectedSubjectFilter = btn.getAttribute('data-parent-filter');
-            renderSubjectFilters();
-            renderGantt();
-          });
-        });
-      }
-
-      function renderGantt() {
-        const table = document.getElementById('ganttTable');
-        if (weeksList.length === 0) return;
-
-        const weeklyLimit = Number(state.exam.weeklyHours) || 10;
-
-        const monthGroups = [];
-        weeksList.forEach(w => {
-          const ym = `${w.year}年${w.month}月`;
-          const last = monthGroups[monthGroups.length - 1];
-          if (last && last.ym === ym) last.count++;
-          else monthGroups.push({ ym, count: 1 });
-        });
-
-        let html = `<div class="gantt-row header-months">
-          <div class="gantt-left-cell">親タスク（科目・目標） ／ 子タスク（勉強内容）</div>
-          <div class="gantt-timeline-cells">`;
-        monthGroups.forEach(g => {
-          html += `<div class="month-cell" style="width: calc(var(--week-col-width) * ${g.count})">${g.ym}</div>`;
-        });
-        html += `</div></div>`;
-
-        html += `<div class="gantt-row header-weeks">
-          <div class="gantt-left-cell">週（月曜始まり） ／ 週別予定負荷</div>
-          <div class="gantt-timeline-cells">`;
-        weeksList.forEach(w => {
-          const cls = w.isCurrent ? 'is-current-week' : (w.isExam ? 'is-exam-week' : '');
-          const roundedLoad = Math.round(w.loadHours * 10) / 10;
-          const isOver = roundedLoad > weeklyLimit;
-          const dayTag = w.isCurrent ? ' (今週)' : (w.isExam ? ' (試験)' : '');
-          html += `<div class="week-cell ${cls}">
-            <span class="week-date-label">${w.label}${dayTag}</span>
-            <span class="week-load-label ${isOver ? 'over-limit' : ''}">${roundedLoad > 0 ? roundedLoad + 'h' : '-'}</span>
-          </div>`;
-        });
-        html += `</div></div>`;
-
-        const visibleParents = state.parents.filter(p => selectedSubjectFilter === 'ALL' || p.id === selectedSubjectFilter);
-
-        if (visibleParents.length === 0) {
-          html += `<div class="empty-box">「＋ 親タスク」から作成するか、右上の「データ」からJSONファイルを読み込んでください。</div>`;
-        } else {
-          visibleParents.forEach((parent) => {
-            const realIndex = state.parents.findIndex(x => x.id === parent.id);
-            const isFirst = realIndex === 0;
-            const isLast = realIndex === state.parents.length - 1;
-
-            const allChildren = state.tasks.filter(t => t.parentId === parent.id);
-            const filteredChildren = allChildren.filter(t => {
-              if (selectedStatusFilter === 'UNFINISHED' && t.status === 'done') return false;
-              if (['doing', 'done'].includes(selectedStatusFilter) && t.status !== selectedStatusFilter) return false;
-              return true;
-            });
-
-            const totalParentHours = Math.round(allChildren.reduce((acc, c) => acc + (Number(c.hours) || 0), 0) * 10) / 10;
-
-            let minIdx = weeksList.length - 1;
-            let maxIdx = 0;
-            if (allChildren.length > 0) {
-              allChildren.forEach(c => {
-                let s = weeksList.findIndex(w => w.key >= c.startWeek);
-                if (s === -1) s = 0;
-                let e = weeksList.findIndex(w => w.key >= c.endWeek);
-                if (e === -1) e = weeksList.length - 1;
-                if (s < minIdx) minIdx = s;
-                if (e > maxIdx) maxIdx = e;
-              });
-            }
-
-            html += `<div class="gantt-row parent-row">
-              <div class="gantt-left-cell">
-                <div class="parent-line">
-                  <div class="parent-title-group">
-                    <button type="button" class="icon-btn" data-toggle-collapse="${parent.id}" title="折りたたみ切替">
-                      ${parent.collapsed ? '▶' : '▼'}
-                    </button>
-                    <span class="color-bar-dot" style="background:${parent.color}"></span>
-                    <span class="parent-name" data-edit-parent="${parent.id}">${escapeHtml(parent.subject)}</span>
-                  </div>
-                  <div class="parent-controls">
-                    <button type="button" class="icon-btn" data-move-parent="${parent.id}" data-dir="-1" ${isFirst ? 'disabled' : ''} title="上へ移動">↑</button>
-                    <button type="button" class="icon-btn" data-move-parent="${parent.id}" data-dir="1" ${isLast ? 'disabled' : ''} title="下へ移動">↓</button>
-                    <button type="button" class="mini-add-btn" data-add-child-for="${parent.id}">＋子タスク</button>
-                  </div>
-                </div>
-                <div class="parent-sub-line">
-                  <span class="parent-goal-text" data-edit-parent="${parent.id}">${escapeHtml(parent.goalTitle)}</span>
-                  <span style="font-size:0.7rem;font-weight:700;color:var(--text-sub);flex-shrink:0;">計 ${totalParentHours}h</span>
-                </div>
-              </div>
-              <div class="gantt-timeline-cells">`;
-
-            weeksList.forEach(w => {
-              const cls = w.isCurrent ? 'is-current-week' : (w.isExam ? 'is-exam-week' : '');
-              const pPins = state.milestones.filter(m => m.linkType === 'parent' && m.linkId === parent.id && m.week === w.key);
-              let chipsHtml = '';
-              pPins.forEach(m => {
-                const icon = m.kind === 'pastpaper' ? '📝' : '🎯';
-                const res = m.resultText ? ` (${m.resultText})` : '';
-                const doneCls = m.done ? 'is-achieved' : '';
-                chipsHtml += `<div class="pin-badge ${m.kind} ${doneCls}" data-milestone-id="${m.id}" title="${escapeHtml(m.title)}">
-                  ${icon} ${escapeHtml(m.title)}${escapeHtml(res)}
-                </div>`;
-              });
-              html += `<div class="week-cell cell-interactive ${cls}" data-cell-parent-pin="${parent.id}" data-cell-week="${w.key}">
-                <div class="pin-stack">${chipsHtml}</div>
-              </div>`;
-            });
-
-            if (allChildren.length > 0 && maxIdx >= minIdx) {
-              const spanW = maxIdx - minIdx + 1;
-              html += `<div class="gantt-bar-layer">
-                <div class="parent-span-bar" style="left: calc(var(--week-col-width) * ${minIdx} + 6px); width: calc(var(--week-col-width) * ${spanW} - 12px); background: ${parent.color};"></div>
-              </div>`;
-            }
-
-            html += `</div></div>`;
-
-            if (!parent.collapsed) {
-              filteredChildren.forEach(child => {
-                let startIdx = weeksList.findIndex(w => w.key >= child.startWeek);
-                if (startIdx === -1) startIdx = 0;
-                let endIdx = weeksList.findIndex(w => w.key >= child.endWeek);
-                if (endIdx === -1) endIdx = weeksList.length - 1;
-                if (endIdx < startIdx) endIdx = startIdx;
-
-                const spanWeeks = endIdx - startIdx + 1;
-                const perWeekHours = Math.round((Number(child.hours) / spanWeeks) * 10) / 10;
-                const statusLabels = { todo: '未着手', doing: '進行中', done: '完了' };
-                const statusClass = `status-${child.status || 'todo'}`;
-
-                html += `<div class="gantt-row child-row">
-                  <div class="gantt-left-cell">
-                    <div class="child-line">
-                      <span class="child-title ${child.status === 'done' ? 'done-text' : ''}" data-edit-task="${child.id}">
-                        ${escapeHtml(child.title)}
-                      </span>
-                      <div class="child-right-meta">
-                        <span class="child-hours">${child.hours}h</span>
-                        <button type="button" class="status-dot-btn ${statusClass}" data-cycle-status="${child.id}">
-                          ${statusLabels[child.status] || '未着手'}
-                        </button>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="gantt-timeline-cells">`;
-
-                weeksList.forEach(w => {
-                  const cls = w.isCurrent ? 'is-current-week' : (w.isExam ? 'is-exam-week' : '');
-                  const cPins = state.milestones.filter(m => m.linkType === 'child' && m.linkId === child.id && m.week === w.key);
-                  let chipsHtml = '';
-                  cPins.forEach(m => {
-                    const icon = m.kind === 'pastpaper' ? '📝' : '🎯';
-                    const res = m.resultText ? ` (${m.resultText})` : '';
-                    const doneCls = m.done ? 'is-achieved' : '';
-                    chipsHtml += `<div class="pin-badge ${m.kind} ${doneCls}" data-milestone-id="${m.id}" title="${escapeHtml(m.title)}">
-                      ${icon} ${escapeHtml(m.title)}${escapeHtml(res)}
-                    </div>`;
-                  });
-                  html += `<div class="week-cell cell-interactive ${cls}" data-cell-child-pin="${child.id}" data-cell-week="${w.key}">
-                    <div class="pin-stack">${chipsHtml}</div>
-                  </div>`;
-                });
-
-                html += `<div class="gantt-bar-layer">
-                  <div class="gantt-bar ${child.status === 'done' ? 'is-done' : ''}"
-                       data-edit-task="${child.id}"
-                       style="left: calc(var(--week-col-width) * ${startIdx} + 4px); width: calc(var(--week-col-width) * ${spanWeeks} - 8px); background: ${parent.color};">
-                    <span class="gantt-bar-label">${escapeHtml(child.title)}（週${perWeekHours}h）</span>
-                  </div>
-                </div>`;
-
-                html += `</div></div>`;
-              });
-            }
-          });
-        }
-
-        table.innerHTML = html;
-
-        table.querySelectorAll('[data-toggle-collapse]').forEach(btn => {
-          btn.addEventListener('click', async (e) => {
-            e.stopPropagation();
-            const pid = btn.getAttribute('data-toggle-collapse');
-            const p = state.parents.find(x => x.id === pid);
-            if (p) {
-              p.collapsed = !p.collapsed;
-              await saveState();
-              renderGantt();
-            }
-          });
-        });
-
-        table.querySelectorAll('[data-move-parent]').forEach(btn => {
-          btn.addEventListener('click', async (e) => {
-            e.stopPropagation();
-            const pid = btn.getAttribute('data-move-parent');
-            const dir = Number(btn.getAttribute('data-dir'));
-            const idx = state.parents.findIndex(x => x.id === pid);
-            const targetIdx = idx + dir;
-            if (idx < 0 || targetIdx < 0 || targetIdx >= state.parents.length) return;
-            const temp = state.parents[idx];
-            state.parents[idx] = state.parents[targetIdx];
-            state.parents[targetIdx] = temp;
-            await saveState();
-            renderSubjectFilters();
-            renderGantt();
-          });
-        });
-
-        table.querySelectorAll('[data-edit-parent]').forEach(el => {
-          el.addEventListener('click', () => openParentModal(el.getAttribute('data-edit-parent')));
-        });
-
-        table.querySelectorAll('[data-add-child-for]').forEach(btn => {
-          btn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            openTaskModal(null, btn.getAttribute('data-add-child-for'));
-          });
-        });
-
-        table.querySelectorAll('[data-edit-task]').forEach(el => {
-          el.addEventListener('click', (e) => {
-            e.stopPropagation();
-            openTaskModal(el.getAttribute('data-edit-task'));
-          });
-        });
-
-        table.querySelectorAll('[data-cycle-status]').forEach(btn => {
-          btn.addEventListener('click', async (e) => {
-            e.stopPropagation();
-            const id = btn.getAttribute('data-cycle-status');
-            const task = state.tasks.find(x => x.id === id);
-            if (!task) return;
-            if (task.status === 'todo') task.status = 'doing';
-            else if (task.status === 'doing') task.status = 'done';
-            else task.status = 'todo';
-            await saveState();
-            renderAll();
-          });
-        });
-
-        table.querySelectorAll('[data-milestone-id]').forEach(chip => {
-          chip.addEventListener('click', (e) => {
-            e.stopPropagation();
-            openMilestoneModal(chip.getAttribute('data-milestone-id'));
-          });
-        });
-
-        table.querySelectorAll('[data-cell-parent-pin]').forEach(cell => {
-          cell.addEventListener('click', () => {
-            openMilestoneModal(null, cell.getAttribute('data-cell-week'), `parent:${cell.getAttribute('data-cell-parent-pin')}`);
-          });
-        });
-
-        table.querySelectorAll('[data-cell-child-pin]').forEach(cell => {
-          cell.addEventListener('click', () => {
-            openMilestoneModal(null, cell.getAttribute('data-cell-week'), `child:${cell.getAttribute('data-cell-child-pin')}`);
-          });
-        });
-      }
-
-      function populateWeekSelects() {
-        const selects = [
-          document.getElementById('inputTaskStartWeek'),
-          document.getElementById('inputTaskEndWeek'),
-          document.getElementById('inputMilestoneWeek')
-        ];
-        const optionsHtml = weeksList.map(w => {
-          const tag = w.isCurrent ? ' (今週)' : (w.isExam ? ' (試験週)' : '');
-          return `<option value="${w.key}">${w.year}/${w.label}週${tag}</option>`;
-        }).join('');
-        selects.forEach(s => {
-          if (s) s.innerHTML = optionsHtml;
-        });
-      }
-
-      function populateParentSelect() {
-        const sel = document.getElementById('inputTaskParentId');
-        sel.innerHTML = state.parents.map(p => `<option value="${p.id}">${escapeHtml(p.subject)}</option>`).join('');
-      }
-
-      function populateMilestoneLinkSelect() {
-        const sel = document.getElementById('inputMilestoneTargetLink');
-        let html = `<optgroup label="親タスク（科目・区分全体）">`;
-        state.parents.forEach(p => {
-          html += `<option value="parent:${p.id}">${escapeHtml(p.subject)}</option>`;
-        });
-        html += `</optgroup>`;
-
-        if (state.tasks.length > 0) {
-          html += `<optgroup label="子タスク（個別の学習内容）">`;
-          state.tasks.forEach(t => {
-            const p = state.parents.find(x => x.id === t.parentId);
-            const prefix = p ? p.subject + ' ▶ ' : '';
-            html += `<option value="child:${t.id}">${escapeHtml(prefix + t.title)}</option>`;
-          });
-          html += `</optgroup>`;
-        }
-        sel.innerHTML = html;
-      }
-
-      function renderColorSwatches() {
-        const wrap = document.getElementById('parentColorSwatches');
-        wrap.innerHTML = PALETTE.map(c => {
-          const sel = c === selectedColor ? 'selected' : '';
-          return `<div class="color-swatch ${sel}" style="background:${c}" data-color="${c}"></div>`;
-        }).join('');
-        wrap.querySelectorAll('.color-swatch').forEach(el => {
-          el.addEventListener('click', () => {
-            selectedColor = el.getAttribute('data-color');
-            renderColorSwatches();
-          });
-        });
-      }
-
-      function scrollToCurrentWeek() {
-        const container = document.getElementById('ganttScrollContainer');
-        const curCell = container.querySelector('.header-weeks .week-cell.is-current-week');
-        if (curCell) {
-          container.scrollTo({ left: Math.max(0, curCell.offsetLeft - 80), behavior: 'smooth' });
-        }
-      }
-
-      function openModal(id) {
-        document.getElementById(id).classList.add('open');
-      }
-
-      function closeModal(id) {
-        document.getElementById(id).classList.remove('open');
-      }
-
-      function openSettingsModal() {
-        document.getElementById('inputExamName').value = state.exam.name;
-        document.getElementById('inputTargetScore').value = state.exam.targetNote || '';
-        document.getElementById('inputStartDate').value = state.exam.startDate;
-        document.getElementById('inputExamDate').value = state.exam.examDate;
-        document.getElementById('inputWeeklyHours').value = state.exam.weeklyHours;
-        openModal('settingsModal');
-      }
-
-      function openParentModal(parentId) {
-        const isEdit = Boolean(parentId);
-        const p = isEdit ? state.parents.find(x => x.id === parentId) : null;
-        document.getElementById('parentModalTitle').textContent = isEdit ? '親タスクの編集' : '親タスクの追加';
-        document.getElementById('inputParentId').value = p ? p.id : '';
-        document.getElementById('inputParentSubject').value = p ? p.subject : '';
-        document.getElementById('inputParentGoalTitle').value = p ? p.goalTitle : '';
-
-        selectedColor = p && p.color ? p.color : PALETTE[state.parents.length % PALETTE.length];
-        renderColorSwatches();
-        document.getElementById('btnDeleteParent').style.display = isEdit ? 'inline-flex' : 'none';
-        openModal('parentModal');
-      }
-
-      function openTaskModal(taskId, defaultParentId) {
-        if (state.parents.length === 0) {
-          openParentModal(null);
-          return;
-        }
-        populateWeekSelects();
-        populateParentSelect();
-
-        const isEdit = Boolean(taskId);
-        const task = isEdit ? state.tasks.find(t => t.id === taskId) : null;
-        document.getElementById('taskModalTitle').textContent = isEdit ? '子タスクの編集' : '子タスクの追加';
-        document.getElementById('inputTaskId').value = task ? task.id : '';
-        document.getElementById('inputTaskParentId').value = task ? task.parentId : (defaultParentId || state.parents[0].id);
-        document.getElementById('inputTaskTitle').value = task ? task.title : '';
-
-        const curWeekKey = (weeksList.find(w => w.isCurrent) || weeksList[0]).key;
-        document.getElementById('inputTaskStartWeek').value = task ? task.startWeek : curWeekKey;
-        document.getElementById('inputTaskEndWeek').value = task ? task.endWeek : curWeekKey;
-        document.getElementById('inputTaskHours').value = task ? task.hours : 10;
-        document.getElementById('inputTaskStatus').value = task ? task.status : 'todo';
-
-        document.getElementById('btnDeleteTask').style.display = isEdit ? 'inline-flex' : 'none';
-        openModal('taskModal');
-      }
-
-      function openMilestoneModal(milestoneId, defaultWeek, defaultLinkVal) {
-        if (state.parents.length === 0) {
-          openParentModal(null);
-          return;
-        }
-        populateWeekSelects();
-        populateMilestoneLinkSelect();
-        const isEdit = Boolean(milestoneId);
-        const m = isEdit ? state.milestones.find(x => x.id === milestoneId) : null;
-
-        document.getElementById('milestoneModalTitle').textContent = isEdit ? '期日目標・過去問ピンの編集' : '期日目標・過去問ピンの追加';
-        document.getElementById('inputMilestoneId').value = m ? m.id : '';
-
-        if (m) {
-          document.getElementById('inputMilestoneTargetLink').value = `${m.linkType || 'parent'}:${m.linkId}`;
-        } else if (defaultLinkVal) {
-          document.getElementById('inputMilestoneTargetLink').value = defaultLinkVal;
-        }
-
-        document.getElementById('inputMilestoneKind').value = m ? m.kind : 'target';
-        const curWeekKey = defaultWeek || (weeksList.find(w => w.isCurrent) || weeksList[0]).key;
-        document.getElementById('inputMilestoneWeek').value = m ? m.week : curWeekKey;
-        document.getElementById('inputMilestoneTitle').value = m ? m.title : '';
-        document.getElementById('inputMilestoneActualRate').value = m && m.resultText ? m.resultText : '';
-        document.getElementById('inputMilestoneDone').checked = Boolean(m && m.done);
-
-        document.getElementById('btnDeleteMilestone').style.display = isEdit ? 'inline-flex' : 'none';
-        openModal('milestoneModal');
-      }
-
-      function renderAll() {
-        generateWeeks();
-        renderSummary();
-        renderSubjectFilters();
-        renderGantt();
-      }
-
-      async function init() {
-        state = await loadState();
-        renderAll();
-        setTimeout(scrollToCurrentWeek, 120);
-
-        document.querySelectorAll('[data-close]').forEach(btn => {
-          btn.addEventListener('click', () => closeModal(btn.getAttribute('data-close')));
-        });
-
-        document.querySelectorAll('.modal-backdrop').forEach(backdrop => {
-          backdrop.addEventListener('click', (e) => {
-            if (e.target === backdrop) backdrop.classList.remove('open');
-          });
-        });
-
-        document.getElementById('headerGoalArea').addEventListener('click', openSettingsModal);
-        document.getElementById('btnOpenSettings').addEventListener('click', openSettingsModal);
-        document.getElementById('btnOpenParentModal').addEventListener('click', () => openParentModal(null));
-        document.getElementById('btnOpenTaskModal').addEventListener('click', () => openTaskModal(null));
-        document.getElementById('btnOpenMilestoneModal').addEventListener('click', () => openMilestoneModal(null));
-        document.getElementById('btnOpenBackupModal').addEventListener('click', () => openModal('backupModal'));
-        document.getElementById('btnScrollCurrentWeek').addEventListener('click', scrollToCurrentWeek);
-
-        document.getElementById('statusFilterSelect').addEventListener('change', (e) => {
-          selectedStatusFilter = e.target.value;
+      const chips = [
+        `<button type="button" class="chip ${selectedSubjectFilter === 'ALL' ? 'active' : ''}" data-filter="ALL">すべて</button>`,
+        ...state.parents.map((p) => `<button type="button" class="chip ${selectedSubjectFilter === p.id ? 'active' : ''}" data-filter="${p.id}">${escapeHtml(p.subject.split('：')[0])}</button>`)
+      ];
+      container.innerHTML = chips.join('');
+      container.querySelectorAll('[data-filter]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedSubjectFilter = btn.dataset.filter;
+          renderFilters();
           renderGantt();
         });
+      });
+    }
 
-        document.getElementById('settingsForm').addEventListener('submit', async (e) => {
-          e.preventDefault();
-          state.exam.name = document.getElementById('inputExamName').value.trim() || '学習計画';
-          state.exam.targetNote = document.getElementById('inputTargetScore').value.trim();
-          state.exam.startDate = document.getElementById('inputStartDate').value;
-          state.exam.examDate = document.getElementById('inputExamDate').value;
-          state.exam.weeklyHours = Number(document.getElementById('inputWeeklyHours').value) || 10;
-          await saveState();
-          closeModal('settingsModal');
-          renderAll();
-          showToast('基本設定を保存しました');
-        });
+    function renderGantt() {
+      const table = $('ganttTable');
+      if (weeksList.length === 0) return;
 
-        document.getElementById('parentForm').addEventListener('submit', async (e) => {
-          e.preventDefault();
-          const id = document.getElementById('inputParentId').value;
-          const existing = id ? state.parents.find(x => x.id === id) : null;
+      const monthGroups = [];
+      weeksList.forEach((w) => {
+        const ym = `${w.year}年${w.month}月`;
+        const last = monthGroups[monthGroups.length - 1];
+        if (last && last.ym === ym) last.count++;
+        else monthGroups.push({ ym, count: 1 });
+      });
 
-          const payload = {
-            id: id || ('p_' + Date.now()),
-            subject: document.getElementById('inputParentSubject').value.trim(),
-            goalTitle: document.getElementById('inputParentGoalTitle').value.trim(),
-            color: selectedColor,
-            collapsed: existing ? Boolean(existing.collapsed) : false
-          };
+      let html = `<div class="gantt-row header-months">
+        <div class="gantt-left">科目 ／ タスク</div>
+        <div class="gantt-timeline">
+          ${monthGroups.map((g) => `<div class="month-cell" style="width:calc(var(--week-col) * ${g.count})">${g.ym}</div>`).join('')}
+        </div>
+      </div>`;
 
-          if (id) {
-            const idx = state.parents.findIndex(x => x.id === id);
-            if (idx !== -1) state.parents[idx] = payload;
-          } else {
-            state.parents.push(payload);
-          }
+      html += `<div class="gantt-row header-weeks">
+        <div class="gantt-left">週（月曜始まり）</div>
+        <div class="gantt-timeline">
+          ${weeksList.map((w) => {
+            const cls = w.isCurrent ? 'is-current' : (w.isExam ? 'is-exam' : '');
+            const tag = w.isCurrent ? ' 今週' : (w.isExam ? ' 試験' : '');
+            return `<div class="week-cell ${cls}">${w.label}${tag}</div>`;
+          }).join('')}
+        </div>
+      </div>`;
 
-          await saveState();
-          closeModal('parentModal');
-          renderAll();
-          showToast('親タスクを保存しました');
-        });
+      const visibleParents = state.parents.filter((p) => selectedSubjectFilter === 'ALL' || p.id === selectedSubjectFilter);
+      const statusLabels = { todo: '未着手', doing: '進行中', done: '完了' };
 
-        document.getElementById('btnDeleteParent').addEventListener('click', async () => {
-          const id = document.getElementById('inputParentId').value;
-          if (!id) return;
-          const childIds = state.tasks.filter(t => t.parentId === id).map(t => t.id);
-          state.parents = state.parents.filter(p => p.id !== id);
-          state.tasks = state.tasks.filter(t => t.parentId !== id);
-          state.milestones = state.milestones.filter(m => {
-            if (m.linkType === 'parent' && m.linkId === id) return false;
-            if (m.linkType === 'child' && childIds.includes(m.linkId)) return false;
+      if (visibleParents.length === 0) {
+        html += '<div class="empty-box">「＋ 親タスク」から作成するか、「💾 データ」からJSONを読み込んでください</div>';
+      } else {
+        visibleParents.forEach((parent) => {
+          const pIdx = state.parents.findIndex((x) => x.id === parent.id);
+          const allChildren = state.tasks.filter((t) => t.parentId === parent.id);
+          const children = allChildren.filter((t) => {
+            if (selectedStatusFilter === 'UNFINISHED' && t.status === 'done') return false;
+            if ((selectedStatusFilter === 'doing' || selectedStatusFilter === 'done') && t.status !== selectedStatusFilter) return false;
             return true;
           });
-          await saveState();
-          closeModal('parentModal');
-          renderAll();
-          showToast('親タスクを削除しました');
-        });
 
-        document.getElementById('taskForm').addEventListener('submit', async (e) => {
-          e.preventDefault();
-          const id = document.getElementById('inputTaskId').value;
-          let sWeek = document.getElementById('inputTaskStartWeek').value;
-          let eWeek = document.getElementById('inputTaskEndWeek').value;
-          if (eWeek < sWeek) {
-            const tmp = sWeek;
-            sWeek = eWeek;
-            eWeek = tmp;
+          let minIdx = weeksList.length - 1;
+          let maxIdx = 0;
+          if (allChildren.length > 0) {
+            allChildren.forEach((c) => {
+              let s = weeksList.findIndex((w) => w.key >= c.startWeek);
+              if (s === -1) s = 0;
+              let e = weeksList.findIndex((w) => w.key >= c.endWeek);
+              if (e === -1) e = weeksList.length - 1;
+              if (s < minIdx) minIdx = s;
+              if (e > maxIdx) maxIdx = e;
+            });
           }
 
-          const payload = {
-            id: id || ('t_' + Date.now()),
-            parentId: document.getElementById('inputTaskParentId').value,
-            title: document.getElementById('inputTaskTitle').value.trim(),
-            startWeek: sWeek,
-            endWeek: eWeek,
-            hours: Number(document.getElementById('inputTaskHours').value) || 5,
-            status: document.getElementById('inputTaskStatus').value
-          };
+          html += `<div class="gantt-row parent-row">
+            <div class="gantt-left">
+              <div class="row-top">
+                <div class="row-title-wrap">
+                  <button type="button" class="mini-btn" data-collapse="${parent.id}" aria-label="折りたたみ">${parent.collapsed ? '▶' : '▼'}</button>
+                  <span class="color-bar" style="background:${parent.color}"></span>
+                  <span class="parent-name" data-edit-parent="${parent.id}" data-tip="${escapeHtml(parent.subject + (parent.goalTitle ? '\n' + parent.goalTitle : ''))}">${escapeHtml(parent.subject)}</span>
+                </div>
+                <div class="row-controls">
+                  <button type="button" class="mini-btn" data-move-parent="${parent.id}" data-dir="-1" ${pIdx === 0 ? 'disabled' : ''}>↑</button>
+                  <button type="button" class="mini-btn" data-move-parent="${parent.id}" data-dir="1" ${pIdx === state.parents.length - 1 ? 'disabled' : ''}>↓</button>
+                  <button type="button" class="mini-add" data-add-child="${parent.id}">＋子</button>
+                </div>
+              </div>
+            </div>
+            <div class="gantt-timeline">
+              ${weeksList.map((w) => {
+                const cls = w.isCurrent ? 'is-current' : (w.isExam ? 'is-exam' : '');
+                const pins = state.milestones.filter((m) => m.linkType === 'parent' && m.linkId === parent.id && m.week === w.key);
+                const pinsHtml = pins.map((m) => {
+                  const icon = m.kind === 'pastpaper' ? '📝' : '🎯';
+                  const full = `${icon} ${m.title}${m.resultText ? ' (' + m.resultText + ')' : ''}`;
+                  return `<div class="pin-badge ${m.kind} ${m.done ? 'is-done' : ''}" data-pin-id="${m.id}" data-tip="${escapeHtml(full)}">${escapeHtml(full)}</div>`;
+                }).join('');
+                return `<div class="week-cell parent-timeline-cell ${cls}" data-cell-link="parent:${parent.id}" data-cell-week="${w.key}"><div class="pin-stack">${pinsHtml}</div></div>`;
+              }).join('')}
+              ${(allChildren.length > 0 && maxIdx >= minIdx) ? `
+                <div class="bar-layer">
+                  <div class="parent-span-bar" style="left:calc(var(--week-col) * ${minIdx} + 6px);width:calc(var(--week-col) * ${maxIdx - minIdx + 1} - 12px);background:${parent.color};"></div>
+                </div>
+              ` : ''}
+            </div>
+          </div>`;
 
-          if (id) {
-            const idx = state.tasks.findIndex(x => x.id === id);
-            if (idx !== -1) state.tasks[idx] = payload;
-          } else {
-            state.tasks.push(payload);
+          if (!parent.collapsed) {
+            children.forEach((child, cVisibleIdx) => {
+              let sIdx = weeksList.findIndex((w) => w.key >= child.startWeek);
+              if (sIdx === -1) sIdx = 0;
+              let eIdx = weeksList.findIndex((w) => w.key >= child.endWeek);
+              if (eIdx === -1) eIdx = weeksList.length - 1;
+              if (eIdx < sIdx) eIdx = sIdx;
+              const span = eIdx - sIdx + 1;
+
+              const siblingIdx = allChildren.findIndex((x) => x.id === child.id);
+
+              html += `<div class="gantt-row child-row">
+                <div class="gantt-left">
+                  <div class="row-top">
+                    <span class="child-title ${child.status === 'done' ? 'is-done' : ''}" data-edit-task="${child.id}" data-tip="${escapeHtml(child.title)}">${escapeHtml(child.title)}</span>
+                    <div class="row-controls">
+                      <button type="button" class="mini-btn" data-move-child="${child.id}" data-dir="-1" ${siblingIdx === 0 ? 'disabled' : ''}>↑</button>
+                      <button type="button" class="mini-btn" data-move-child="${child.id}" data-dir="1" ${siblingIdx === allChildren.length - 1 ? 'disabled' : ''}>↓</button>
+                      <button type="button" class="status-btn status-${child.status}" data-cycle-status="${child.id}">${statusLabels[child.status]}</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="gantt-timeline">
+                  ${weeksList.map((w) => {
+                    const cls = w.isCurrent ? 'is-current' : (w.isExam ? 'is-exam' : '');
+                    const pins = state.milestones.filter((m) => m.linkType === 'child' && m.linkId === child.id && m.week === w.key);
+                    const pinsHtml = pins.map((m) => {
+                      const icon = m.kind === 'pastpaper' ? '📝' : '🎯';
+                      const full = `${icon} ${m.title}${m.resultText ? ' (' + m.resultText + ')' : ''}`;
+                      return `<div class="pin-badge ${m.kind} ${m.done ? 'is-done' : ''}" data-pin-id="${m.id}" data-tip="${escapeHtml(full)}">${escapeHtml(full)}</div>`;
+                    }).join('');
+                    return `<div class="week-cell child-timeline-cell ${cls}" data-cell-link="child:${child.id}" data-cell-week="${w.key}"><div class="pin-stack">${pinsHtml}</div></div>`;
+                  }).join('')}
+                  <div class="bar-layer">
+                    <div class="gantt-bar ${child.status === 'done' ? 'is-done' : ''}" data-edit-task="${child.id}" data-tip="${escapeHtml(child.title)}"
+                         style="left:calc(var(--week-col) * ${sIdx} + 4px);width:calc(var(--week-col) * ${span} - 8px);background:${parent.color};">
+                      <span class="gantt-bar-label">${escapeHtml(child.title)}</span>
+                    </div>
+                  </div>
+                </div>
+              </div>`;
+            });
           }
-
-          await saveState();
-          closeModal('taskModal');
-          renderAll();
-          showToast('子タスクを保存しました');
         });
+      }
 
-        document.getElementById('btnDeleteTask').addEventListener('click', async () => {
-          const id = document.getElementById('inputTaskId').value;
-          if (!id) return;
-          state.tasks = state.tasks.filter(t => t.id !== id);
-          state.milestones = state.milestones.filter(m => !(m.linkType === 'child' && m.linkId === id));
+      table.innerHTML = html;
+
+      // Bindings
+      table.querySelectorAll('[data-collapse]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const p = state.parents.find((x) => x.id === btn.dataset.collapse);
+          if (!p) return;
+          p.collapsed = !p.collapsed;
           await saveState();
-          closeModal('taskModal');
-          renderAll();
-          showToast('子タスクを削除しました');
+          renderGantt();
         });
+      });
 
-        document.getElementById('milestoneForm').addEventListener('submit', async (e) => {
-          e.preventDefault();
-          const id = document.getElementById('inputMilestoneId').value;
-          const linkVal = document.getElementById('inputMilestoneTargetLink').value || '';
-          const [linkType, linkId] = linkVal.split(':');
-
-          const payload = {
-            id: id || ('m_' + Date.now()),
-            linkType: linkType || 'parent',
-            linkId: linkId || (state.parents[0] ? state.parents[0].id : ''),
-            kind: document.getElementById('inputMilestoneKind').value,
-            week: document.getElementById('inputMilestoneWeek').value,
-            title: document.getElementById('inputMilestoneTitle').value.trim(),
-            resultText: document.getElementById('inputMilestoneActualRate').value.trim(),
-            done: document.getElementById('inputMilestoneDone').checked
-          };
-
-          if (id) {
-            const idx = state.milestones.findIndex(x => x.id === id);
-            if (idx !== -1) state.milestones[idx] = payload;
-          } else {
-            state.milestones.push(payload);
-          }
-
+      table.querySelectorAll('[data-move-parent]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const idx = state.parents.findIndex((x) => x.id === btn.dataset.moveParent);
+          const target = idx + Number(btn.dataset.dir);
+          if (idx < 0 || target < 0 || target >= state.parents.length) return;
+          [state.parents[idx], state.parents[target]] = [state.parents[target], state.parents[idx]];
           await saveState();
-          closeModal('milestoneModal');
           renderAll();
-          showToast('ピンを保存しました');
         });
+      });
 
-        document.getElementById('btnDeleteMilestone').addEventListener('click', async () => {
-          const id = document.getElementById('inputMilestoneId').value;
-          if (!id) return;
-          state.milestones = state.milestones.filter(m => m.id !== id);
+      table.querySelectorAll('[data-move-child]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const id = btn.dataset.moveChild;
+          const dir = Number(btn.dataset.dir);
+          const task = state.tasks.find((t) => t.id === id);
+          if (!task) return;
+          const siblings = state.tasks.filter((t) => t.parentId === task.parentId);
+          const sIdx = siblings.findIndex((t) => t.id === id);
+          const targetSibling = siblings[sIdx + dir];
+          if (!targetSibling) return;
+          const gA = state.tasks.indexOf(task);
+          const gB = state.tasks.indexOf(targetSibling);
+          [state.tasks[gA], state.tasks[gB]] = [state.tasks[gB], state.tasks[gA]];
           await saveState();
-          closeModal('milestoneModal');
+          renderAll();
+        });
+      });
+
+      table.querySelectorAll('[data-edit-parent]').forEach((el) => {
+        el.addEventListener('click', () => openParentDialog(el.dataset.editParent));
+      });
+      table.querySelectorAll('[data-add-child]').forEach((btn) => {
+        btn.addEventListener('click', () => openTaskDialog(null, btn.dataset.addChild));
+      });
+      table.querySelectorAll('[data-edit-task]').forEach((el) => {
+        el.addEventListener('click', (e) => {
+          e.stopPropagation();
+          openTaskDialog(el.dataset.editTask);
+        });
+      });
+      table.querySelectorAll('[data-cycle-status]').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          cycleTaskStatus(btn.dataset.cycleStatus);
+        });
+      });
+      table.querySelectorAll('[data-pin-id]').forEach((el) => {
+        el.addEventListener('click', (e) => {
+          e.stopPropagation();
+          openMilestoneDialog(el.dataset.pinId);
+        });
+      });
+      table.querySelectorAll('[data-cell-link]').forEach((cell) => {
+        cell.addEventListener('click', () => {
+          openMilestoneDialog(null, cell.dataset.cellWeek, cell.dataset.cellLink);
+        });
+      });
+
+      // Tooltip binding for truncated bars & pins
+      const tip = $('floatTip');
+      table.querySelectorAll('[data-tip]').forEach((el) => {
+        el.addEventListener('mouseenter', (e) => {
+          tip.textContent = el.dataset.tip;
+          tip.classList.remove('hidden');
+          const r = el.getBoundingClientRect();
+          tip.style.left = Math.min(window.innerWidth - tip.offsetWidth - 10, Math.max(10, r.left)) + 'px';
+          tip.style.top = Math.max(10, r.top - tip.offsetHeight - 6) + 'px';
+        });
+        el.addEventListener('mouseleave', () => tip.classList.add('hidden'));
+      });
+    }
+
+    async function cycleTaskStatus(taskId) {
+      const t = state.tasks.find((x) => x.id === taskId);
+      if (!t) return;
+      t.status = t.status === 'todo' ? 'doing' : (t.status === 'doing' ? 'done' : 'todo');
+      await saveState();
+      renderAll();
+    }
+
+    function scrollToCurrentWeek() {
+      const scroller = $('ganttScroll');
+      const cur = scroller.querySelector('.header-weeks .week-cell.is-current');
+      if (cur) scroller.scrollTo({ left: Math.max(0, cur.offsetLeft - 60), behavior: 'smooth' });
+    }
+
+    function populateWeekSelects() {
+      const opts = weeksList.map((w) => `<option value="${w.key}">${w.year}/${w.label}週${w.isCurrent ? ' (今週)' : ''}</option>`).join('');
+      ['inputTaskStartWeek', 'inputTaskEndWeek', 'inputMilestoneWeek'].forEach((id) => { $(id).innerHTML = opts; });
+    }
+
+    function renderColorSwatches() {
+      const wrap = $('parentColorSwatches');
+      wrap.innerHTML = PALETTE.map((c) => `<div class="swatch ${c === selectedColor ? 'selected' : ''}" style="background:${c}" data-color="${c}"></div>`).join('');
+      wrap.querySelectorAll('[data-color]').forEach((el) => {
+        el.addEventListener('click', () => {
+          selectedColor = el.dataset.color;
+          renderColorSwatches();
+        });
+      });
+    }
+
+    function openConfirm(title, message, onConfirm) {
+      $('confirmTitle').textContent = title;
+      $('confirmMessage').textContent = message;
+      pendingConfirmAction = onConfirm;
+      $('confirmDialog').showModal();
+    }
+
+    function openSettingsDialog() {
+      $('inputExamName').value = state.exam.name;
+      $('inputStartDate').value = state.exam.startDate;
+      $('inputExamDate').value = state.exam.examDate;
+      $('settingsDialog').showModal();
+    }
+
+    function openParentDialog(parentId) {
+      const p = parentId ? state.parents.find((x) => x.id === parentId) : null;
+      $('parentDialogTitle').textContent = p ? '親タスクを編集' : '親タスクを追加';
+      $('inputParentId').value = p ? p.id : '';
+      $('inputParentSubject').value = p ? p.subject : '';
+      $('inputParentGoal').value = p ? p.goalTitle : '';
+      selectedColor = p ? p.color : PALETTE[state.parents.length % PALETTE.length];
+      renderColorSwatches();
+      $('btnDeleteParent').classList.toggle('hidden', !p);
+      $('parentDialog').showModal();
+    }
+
+    function openTaskDialog(taskId, defaultParentId) {
+      if (state.parents.length === 0) { openParentDialog(null); return; }
+      populateWeekSelects();
+      $('inputTaskParentId').innerHTML = state.parents.map((p) => `<option value="${p.id}">${escapeHtml(p.subject)}</option>`).join('');
+
+      const t = taskId ? state.tasks.find((x) => x.id === taskId) : null;
+      const curKey = (weeksList.find((w) => w.isCurrent) || weeksList[0]).key;
+      $('taskDialogTitle').textContent = t ? '子タスクを編集' : '子タスクを追加';
+      $('inputTaskId').value = t ? t.id : '';
+      $('inputTaskParentId').value = t ? t.parentId : (defaultParentId || state.parents[0].id);
+      $('inputTaskTitle').value = t ? t.title : '';
+      $('inputTaskStartWeek').value = t ? t.startWeek : curKey;
+      $('inputTaskEndWeek').value = t ? t.endWeek : curKey;
+      $('inputTaskStatus').value = t ? t.status : 'todo';
+      $('btnDeleteTask').classList.toggle('hidden', !t);
+      $('taskDialog').showModal();
+    }
+
+    function shiftTaskWeeks(delta) {
+      const sSel = $('inputTaskStartWeek');
+      const eSel = $('inputTaskEndWeek');
+      const maxIdx = weeksList.length - 1;
+      const nextS = Math.max(0, Math.min(maxIdx, sSel.selectedIndex + delta));
+      const nextE = Math.max(0, Math.min(maxIdx, eSel.selectedIndex + delta));
+      sSel.selectedIndex = nextS;
+      eSel.selectedIndex = nextE;
+    }
+
+    function openMilestoneDialog(pinId, defaultWeek, defaultLink) {
+      if (state.parents.length === 0) { openParentDialog(null); return; }
+      populateWeekSelects();
+      let linkOpts = `<optgroup label="親タスク">${state.parents.map((p) => `<option value="parent:${p.id}">${escapeHtml(p.subject)}</option>`).join('')}</optgroup>`;
+      if (state.tasks.length > 0) {
+        linkOpts += `<optgroup label="子タスク">${state.tasks.map((t) => `<option value="child:${t.id}">${escapeHtml(t.title)}</option>`).join('')}</optgroup>`;
+      }
+      $('inputMilestoneLink').innerHTML = linkOpts;
+
+      const m = pinId ? state.milestones.find((x) => x.id === pinId) : null;
+      const curKey = defaultWeek || (weeksList.find((w) => w.isCurrent) || weeksList[0]).key;
+      $('milestoneDialogTitle').textContent = m ? 'ピンを編集' : 'ピンを追加';
+      $('inputMilestoneId').value = m ? m.id : '';
+      $('inputMilestoneLink').value = m ? `${m.linkType}:${m.linkId}` : (defaultLink || `parent:${state.parents[0].id}`);
+      $('inputMilestoneKind').value = m ? m.kind : 'target';
+      $('inputMilestoneWeek').value = m ? m.week : curKey;
+      $('inputMilestoneTitle').value = m ? m.title : '';
+      $('inputMilestoneResult').value = m ? m.resultText : '';
+      $('inputMilestoneDone').checked = Boolean(m && m.done);
+      $('btnDeleteMilestone').classList.toggle('hidden', !m);
+      $('milestoneDialog').showModal();
+    }
+
+    function openDataDialog() {
+      $('jsonTextarea').value = '';
+      $('dataDialog').showModal();
+    }
+
+    function renderAll() {
+      generateWeeks();
+      renderSummaryAndFocus();
+      renderFilters();
+      renderGantt();
+    }
+
+    async function init() {
+      state = await loadState();
+      renderAll();
+      setTimeout(scrollToCurrentWeek, 100);
+
+      $('headerGoalArea').addEventListener('click', openSettingsDialog);
+      $('btnOpenSettings').addEventListener('click', openSettingsDialog);
+      $('btnOpenData').addEventListener('click', openDataDialog);
+      $('btnAddParent').addEventListener('click', () => openParentDialog(null));
+      $('btnScrollCurrentWeek').addEventListener('click', scrollToCurrentWeek);
+      $('btnShiftBack').addEventListener('click', () => shiftTaskWeeks(-1));
+      $('btnShiftForward').addEventListener('click', () => shiftTaskWeeks(1));
+
+      $('statusFilterSelect').addEventListener('change', (e) => {
+        selectedStatusFilter = e.target.value;
+        renderGantt();
+      });
+
+      $('settingsForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        state.exam.name = $('inputExamName').value.trim() || '学習計画';
+        state.exam.startDate = $('inputStartDate').value;
+        state.exam.examDate = $('inputExamDate').value;
+        await saveState();
+        $('settingsDialog').close();
+        renderAll();
+        showToast('基本設定を保存しました');
+      });
+
+      $('parentForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const id = $('inputParentId').value;
+        const existing = id ? state.parents.find((x) => x.id === id) : null;
+        const payload = {
+          id: id || ('p_' + Date.now()),
+          subject: $('inputParentSubject').value.trim(),
+          goalTitle: $('inputParentGoal').value.trim(),
+          color: selectedColor,
+          collapsed: existing ? existing.collapsed : false
+        };
+        if (existing) {
+          state.parents[state.parents.indexOf(existing)] = payload;
+        } else {
+          state.parents.push(payload);
+        }
+        await saveState();
+        $('parentDialog').close();
+        renderAll();
+        showToast('保存しました');
+      });
+
+      $('btnDeleteParent').addEventListener('click', () => {
+        const id = $('inputParentId').value;
+        const p = state.parents.find((x) => x.id === id);
+        if (!p) return;
+        const childCount = state.tasks.filter((t) => t.parentId === id).length;
+        openConfirm('親タスクの削除', `「${p.subject}」と配下の子タスク（${childCount}件）を削除しますか？`, async () => {
+          const childIds = state.tasks.filter((t) => t.parentId === id).map((t) => t.id);
+          state.parents = state.parents.filter((x) => x.id !== id);
+          state.tasks = state.tasks.filter((t) => t.parentId !== id);
+          state.milestones = state.milestones.filter((m) => !(m.linkType === 'parent' && m.linkId === id) && !(m.linkType === 'child' && childIds.includes(m.linkId)));
+          await saveState();
+          $('parentDialog').close();
           renderAll();
           showToast('削除しました');
         });
+      });
 
-        document.getElementById('btnExportJson').addEventListener('click', async () => {
-          const jsonStr = JSON.stringify(state, null, 2);
-          const fileName = `study-plan-${toDateStr(new Date())}.json`;
+      $('taskForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const id = $('inputTaskId').value;
+        const existing = id ? state.tasks.find((x) => x.id === id) : null;
+        let sW = $('inputTaskStartWeek').value;
+        let eW = $('inputTaskEndWeek').value;
+        if (eW < sW) [sW, eW] = [eW, sW];
+        const payload = {
+          id: id || ('t_' + Date.now()),
+          parentId: $('inputTaskParentId').value,
+          title: $('inputTaskTitle').value.trim(),
+          startWeek: sW,
+          endWeek: eW,
+          hours: existing ? (existing.hours || 0) : 0,
+          status: $('inputTaskStatus').value
+        };
+        if (existing) state.tasks[state.tasks.indexOf(existing)] = payload;
+        else state.tasks.push(payload);
+        await saveState();
+        $('taskDialog').close();
+        renderAll();
+        showToast('保存しました');
+      });
 
-          if (window.location.protocol === 'file:' && navigator.canShare) {
-            try {
-              const file = new File([jsonStr], fileName, { type: 'application/json' });
-              if (navigator.canShare({ files: [file] })) {
-                await navigator.share({
-                  files: [file],
-                  title: '学習計画バックアップ'
-                });
-                showToast('バックアップを共有しました');
-                return;
-              }
-            } catch (err) {
-              if (err && err.name === 'AbortError') return;
+      $('btnDeleteTask').addEventListener('click', () => {
+        const id = $('inputTaskId').value;
+        const t = state.tasks.find((x) => x.id === id);
+        if (!t) return;
+        openConfirm('子タスクの削除', `「${t.title}」を削除しますか？`, async () => {
+          state.tasks = state.tasks.filter((x) => x.id !== id);
+          state.milestones = state.milestones.filter((m) => !(m.linkType === 'child' && m.linkId === id));
+          await saveState();
+          $('taskDialog').close();
+          renderAll();
+          showToast('削除しました');
+        });
+      });
+
+      $('milestoneForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const id = $('inputMilestoneId').value;
+        const [linkType, linkId] = ($('inputMilestoneLink').value || '').split(':');
+        const payload = {
+          id: id || ('m_' + Date.now()),
+          linkType: linkType || 'parent',
+          linkId: linkId || (state.parents[0]?.id || ''),
+          kind: $('inputMilestoneKind').value,
+          week: $('inputMilestoneWeek').value,
+          title: $('inputMilestoneTitle').value.trim(),
+          resultText: $('inputMilestoneResult').value.trim(),
+          done: $('inputMilestoneDone').checked
+        };
+        const idx = id ? state.milestones.findIndex((x) => x.id === id) : -1;
+        if (idx >= 0) state.milestones[idx] = payload;
+        else state.milestones.push(payload);
+        await saveState();
+        $('milestoneDialog').close();
+        renderAll();
+        showToast('ピンを保存しました');
+      });
+
+      $('btnDeleteMilestone').addEventListener('click', () => {
+        const id = $('inputMilestoneId').value;
+        const m = state.milestones.find((x) => x.id === id);
+        if (!m) return;
+        openConfirm('ピンの削除', `「${m.title}」を削除しますか？`, async () => {
+          state.milestones = state.milestones.filter((x) => x.id !== id);
+          await saveState();
+          $('milestoneDialog').close();
+          renderAll();
+          showToast('削除しました');
+        });
+      });
+
+      // Data: Copy / Paste / Export / Import
+      $('btnCopyJson').addEventListener('click', async () => {
+        const str = JSON.stringify(state, null, 2);
+        try {
+          await navigator.clipboard.writeText(str);
+          showToast('JSONをコピーしました');
+        } catch {
+          $('jsonTextarea').value = str;
+          $('jsonTextarea').select();
+          showToast('テキスト欄からコピーしてください');
+        }
+      });
+
+      $('btnApplyJsonText').addEventListener('click', async () => {
+        const raw = $('jsonTextarea').value.trim();
+        if (!raw) { showToast('JSONを貼り付けてください'); return; }
+        try {
+          const parsed = JSON.parse(raw);
+          if (!parsed || !parsed.exam) { showToast('JSON形式が正しくありません'); return; }
+          state = normalizeState(parsed);
+          await saveState();
+          renderAll();
+          $('dataDialog').close();
+          showToast('計画を更新しました');
+        } catch {
+          showToast('JSONの解析に失敗しました');
+        }
+      });
+
+      $('btnExportJson').addEventListener('click', async () => {
+        const jsonStr = JSON.stringify(state, null, 2);
+        const stamp = toDateStr(new Date()).replace(/-/g, '');
+        const fileName = `study_plan_backup_${stamp}.json`;
+        const blob = new Blob([jsonStr], { type: 'application/json' });
+
+        if (location.protocol === 'file:' && navigator.canShare) {
+          try {
+            const file = new File([blob], fileName, { type: 'application/json' });
+            if (navigator.canShare({ files: [file] })) {
+              await navigator.share({ files: [file], title: fileName });
+              showToast('書き出しました');
+              return;
             }
+          } catch (err) {
+            if (err && err.name === 'AbortError') return;
           }
+        }
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = fileName;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        showToast('JSONを書き出しました');
+      });
 
-          const blob = new Blob([jsonStr], { type: 'application/json' });
-          const url = URL.createObjectURL(blob);
-          const a = document.createElement('a');
-          a.href = url;
-          a.download = fileName;
-          document.body.appendChild(a);
-          a.click();
-          document.body.removeChild(a);
-          URL.revokeObjectURL(url);
-          showToast('JSONを書き出しました');
+      $('btnImportJsonTrigger').addEventListener('click', () => $('inputImportJson').click());
+      $('inputImportJson').addEventListener('change', async (e) => {
+        const f = e.target.files?.[0];
+        if (!f) return;
+        try {
+          const parsed = JSON.parse(await f.text());
+          if (!parsed || !parsed.exam) { showToast('JSON形式が正しくありません'); return; }
+          state = normalizeState(parsed);
+          await saveState();
+          renderAll();
+          $('dataDialog').close();
+          showToast('データを復元しました');
+        } catch {
+          showToast('読み込みに失敗しました');
+        } finally {
+          e.target.value = '';
+        }
+      });
+
+      $('btnConfirmOk').addEventListener('click', () => {
+        $('confirmDialog').close();
+        const fn = pendingConfirmAction;
+        pendingConfirmAction = null;
+        if (typeof fn === 'function') fn();
+      });
+
+      document.querySelectorAll('[data-close]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const dlg = $(btn.dataset.close);
+          if (dlg && dlg.open) dlg.close();
         });
+      });
 
-        document.getElementById('inputImportJson').addEventListener('change', (e) => {
-          const file = e.target.files && e.target.files[0];
-          if (!file) return;
-          const reader = new FileReader();
-          reader.onload = async (ev) => {
-            try {
-              const parsed = JSON.parse(ev.target.result);
-              if (parsed && parsed.exam) {
-                state = normalizeState(parsed);
-                await saveState();
-                renderAll();
-                closeModal('backupModal');
-                showToast('データを復元しました');
-              } else {
-                showToast('JSON形式が正しくありません');
-              }
-            } catch (_) {
-              showToast('読み込みに失敗しました');
-            }
-            e.target.value = '';
-          };
-          reader.readAsText(file);
-        });
-      }
+      ['settingsDialog', 'parentDialog', 'taskDialog', 'milestoneDialog', 'dataDialog', 'confirmDialog'].forEach((id) => {
+        const dlg = $(id);
+        dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+      });
+    }
 
-      window.addEventListener('DOMContentLoaded', init);
-    })();
+    window.addEventListener('DOMContentLoaded', init);
+  })();
   </script>
 </body>
 </html>
